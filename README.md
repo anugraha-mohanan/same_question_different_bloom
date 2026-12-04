@@ -17,7 +17,7 @@ gets a different level. Rewriting the informal question with a language model (l
    agreement between wordings, not correctness: the reference is the classifier's own label for the formal wording.
 
 <div align="center">
-<img src="results/figures/rewriting_agreement.png" width="75%" alt="Agreement between formal and informal question wording before and after rewritting">
+<img src="results/figures/rewriting_agreement.png" width="75%" alt="Agreement between formal and informal question wording before and after rewriting">
 </div>
 
 
@@ -32,9 +32,13 @@ gets a different level. Rewriting the informal question with a language model (l
 
 ## Quick start (Windows)
 
-1. Install Python 3.12. Double-click `setup_env.bat` once. It creates `.venv` in this folder and installs the
+0. Get the code and the model:
+    - Download the code: `git clone https://github.com/anugraha-mohanan/same_question_different_bloom.git`
+    (or **Code -> Download ZIP** on GitHub).
+    - Download  [`model.safetensors`](https://github.com/anugraha-mohanan/same_question_different_bloom/releases/download/v1.0/model.safetensors) (438 MB) and put it in `models/bloom_bert_study2/`.
+2. Install Python 3.12. Double-click `setup_env.bat` once. It creates `.venv` in this folder and installs the
    packages (about 1 GB).
-2. Reproduce the results above (about 2 minutes on a CPU, no language model needed):
+3. Reproduce the results above (about 2 minutes on a CPU, no language model needed):
 
    ```
    .venv\Scripts\python.exe reproduce.py
@@ -96,7 +100,9 @@ Modern Approach*, 4th ed.), 12 per lecture. No textbook text is included in this
 
 ## Classifier
 
-Fine-tuned BERT-base, 6 Bloom levels, included in `models/bloom_bert_study2/`.
+Fine-tuned BERT-base, 6 Bloom levels, in `models/bloom_bert_study2/`. The weights file (`model.safetensors`, 438 MB)
+is too large for GitHub. Download it from the [v1.0 release](https://github.com/anugraha-mohanan/same_question_different_bloom/releases/download/v1.0/model.safetensors)
+and put it in `models/bloom_bert_study2/`.
 
 ## Folders
 
