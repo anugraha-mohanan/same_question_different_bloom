@@ -21,9 +21,8 @@ gets a different level. Rewriting the informal question with a language model (l
 </div>
 
 
-2. **Tutor questions.** When the tutor is told the target Bloom level, its first guiding question is at that level
-   (judged by the classifier) for **0.49** of the test questions, compared with **0.31** without the level. These
-   results come from saved tutor replies. The tutor that produced them used a copyrighted textbook, which is not
+2. **Tutor questions.** When the tutor is told the target Bloom level(version A), its first guiding question is at that level
+   (judged by the classifier) for **0.49** of the test questions, compared with **0.31** without the level(version C). A tutor given the level but no textbook text(version B) reaches 54%, so the gain comes from the target levl, not the book text. These results come from saved tutor replies. The tutor that produced them used a copyrighted textbook, which is not
    included, so the replies cannot be generated again.
 
 <div align="center">
@@ -36,9 +35,9 @@ gets a different level. Rewriting the informal question with a language model (l
     - Download the code: `git clone https://github.com/anugraha-mohanan/same_question_different_bloom.git`
     (or **Code -> Download ZIP** on GitHub).
     - Download  [`model.safetensors`](https://github.com/anugraha-mohanan/same_question_different_bloom/releases/download/v1.0/model.safetensors) (438 MB) and put it in `models/bloom_bert_study2/`.
-2. Install Python 3.12. Double-click `setup_env.bat` once. It creates `.venv` in this folder and installs the
+1. Install Python 3.12. Double-click `setup_env.bat` once. It creates `.venv` in this folder and installs the
    packages (about 1 GB).
-3. Reproduce the results above (about 2 minutes on a CPU, no language model needed):
+2. Reproduce the results above (about 2 minutes on a CPU, no language model needed):
 
    ```
    .venv\Scripts\python.exe reproduce.py
