@@ -1,0 +1,34 @@
+unchanged questions re-labelled identically: 31/31
+
+questions changed by the substitutions: 17/48
+rules applied (times): {'vs': 7, 'whats': 6, 'bayes net': 2, 'dont': 1, 'ai': 1, 'bfs': 1, 'cant': 1, 'bayes nets': 1, 'mdp': 1}
+
+matches with the textbook label (48 held-out questions):
+  informal     27/48
+  substituted  27/48
+  rewritten    37/48
+informal -> substituted: gained 0, lost 0, change +0 points (paired 95% bootstrap interval +0 to +0)
+informal -> rewritten: gained 13, lost 3, change +21 points (paired 95% bootstrap interval +6 to +35)
+
+among the 17 changed questions: label changed 1, match gained 0, match lost 0
+                                                                              informal                                                                                         substituted label_informal label_substituted label_textbook
+id                                                                                                                                                                                                                                        
+Q004               i dont really get what 'rational' means for an agent, can u explain                               i do not really get what 'rational' means for an agent, can u explain     Understand        Understand     Understand
+Q008  agent that has a goal vs agent that has a utility... whats the difference really              agent that has a goal versus agent that has a utility... what is the difference really     Understand        Understand        Analyze
+Q010     if we just tell an AI to maximise one objective what could go wrong with that  if we just tell an artificial intelligence to maximise one objective what could go wrong with that     Understand        Understand       Evaluate
+Q020     whats the actual difference between bfs and dfs, they both just visit nodes??    what is the actual difference between breadth-first search and dfs, they both just visit nodes??     Understand        Understand        Analyze
+Q032                     monte carlo tree search vs alpha beta, how are they different                                   monte carlo tree search versus alpha beta, how are they different     Understand        Understand        Analyze
+Q034              are game search algorithms actually that good? whats wrong with them                              are game search algorithms actually that good? what is wrong with them     Understand        Understand     Understand
+Q044                                                     forward vs backward chaining?                                                                   forward versus backward chaining?     Understand        Understand     Understand
+Q052             why cant we just use logic when things are uncertain, why probability                             why cannot we just use logic when things are uncertain, why probability     Understand        Understand     Understand
+Q056                     why is naive bayes so much easier to compute, whats the trick                                     why is naive bayes so much easier to compute, what is the trick     Understand        Understand     Understand
+Q066                                   how does rejection sampling work in a bayes net                                              how does rejection sampling work in a Bayesian network     Understand        Understand          Apply
+Q068                           likelihood weighting vs gibbs sampling, whats different                                       likelihood weighting versus gibbs sampling, what is different     Understand        Understand        Analyze
+Q070                      why do we need causal networks if we already have bayes nets                                 why do we need causal networks if we already have Bayesian networks     Understand        Understand     Understand
+Q072              how would i build a bayes net for figuring out why my car wont start                         how would i build a Bayesian network for figuring out why my car wont start         Create            Create         Create
+Q076                                                        what is a policy in an mdp                                                      what is a policy in an Markov decision process       Remember          Remember       Remember
+Q080                                              value iteration vs policy iteration?                                                            value iteration versus policy iteration?       Evaluate          Evaluate        Analyze
+Q088                                            explore vs exploit, whats the tradeoff                                                        explore versus exploit, what is the tradeoff          Apply        Understand        Analyze
+Q092                                                             passive vs active rl?                                                                           passive versus active rl?       Evaluate          Evaluate     Understand
+
+saved D:\Paper_SameQuestion_DifferentBloom\todo4_simple_text_substitution\results\todo4_substituted.csv

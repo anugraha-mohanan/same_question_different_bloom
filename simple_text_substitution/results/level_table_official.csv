@@ -1,0 +1,385 @@
+id,split,lecture,level,version,text,bert_level,confidence,level_hit,level_shift
+Q001,dev,1,Remember,direct,What does PEAS stand for when we describe a task environment?,Remember,0.997,1.0,0
+Q002,test,1,Remember,direct,What is the Turing test?,Remember,0.996,1.0,0
+Q003,dev,1,Understand,direct,Why doesn't a rational agent need to be omniscient?,Understand,0.994,1.0,0
+Q004,test,1,Understand,direct,Can you explain what it means for an agent to be rational?,Understand,0.996,1.0,0
+Q005,dev,1,Analyze,direct,"How would I classify a crossword puzzle environment: is it fully observable, deterministic, static and discrete?",Analyze,0.979,1.0,0
+Q006,test,1,Apply,direct,How would I write a PEAS description for a self-driving taxi?,Apply,0.506,1.0,0
+Q007,dev,1,Understand,direct,Why does the book prefer the rational-agent approach over the Turing-test approach to AI?,Understand,0.982,1.0,0
+Q008,test,1,Analyze,direct,How do goal-based agents differ from utility-based agents?,Analyze,0.995,1.0,0
+Q009,dev,1,Evaluate,direct,"Should we be worried about the risks of AI, or do the benefits outweigh them?",Evaluate,0.997,1.0,0
+Q010,test,1,Evaluate,direct,Is it a good idea to give an AI system a fixed objective to maximise? What could go wrong?,Evaluate,0.842,1.0,0
+Q011,dev,1,Create,direct,How could I design an agent architecture that combines quick reflex responses with slower deliberate planning?,Create,0.994,1.0,0
+Q012,test,1,Create,direct,"How would I design a learning agent for a game like chess, and which parts would it need?",Create,0.993,1.0,0
+Q013,dev,2,Remember,direct,What does it mean for a heuristic to be admissible?,Remember,0.995,1.0,0
+Q014,test,2,Remember,direct,What is a heuristic function?,Remember,0.997,1.0,0
+Q015,dev,2,Understand,direct,How does iterative deepening search work?,Understand,0.739,1.0,0
+Q016,test,2,Understand,direct,Why does uniform-cost search find the cheapest path?,Understand,0.995,1.0,0
+Q017,dev,2,Understand,direct,"If breadth-first search has branching factor 10 and the solution is at depth 5, roughly how many nodes will it generate?",Understand,0.484,1.0,0
+Q018,test,2,Apply,direct,How do I compute the Manhattan distance heuristic for an 8-puzzle state?,Apply,0.996,1.0,0
+Q019,dev,2,Analyze,direct,How is greedy best-first search different from A* search?,Analyze,0.8,1.0,0
+Q020,test,2,Analyze,direct,What is the difference between breadth-first search and depth-first search?,Analyze,0.546,1.0,0
+Q021,dev,2,Evaluate,direct,Which uninformed search strategy would you recommend when memory is limited and the solution depth is unknown?,Evaluate,0.995,1.0,0
+Q022,test,2,Evaluate,direct,"Is A* always the best search algorithm, or are there problems where it is a bad choice?",Evaluate,0.998,1.0,0
+Q023,dev,2,Create,direct,"How would I formulate route finding in my city as a search problem with states, actions, goal and costs?",Create,0.989,1.0,0
+Q024,test,2,Create,direct,How could I invent an admissible heuristic for a new puzzle by relaxing the rules?,Create,0.994,1.0,0
+Q025,dev,3,Remember,direct,What is alpha-beta pruning?,Remember,0.998,1.0,0
+Q026,test,3,Remember,direct,What is a zero-sum game?,Remember,0.997,1.0,0
+Q027,dev,3,Understand,direct,Why does the order of moves matter for alpha-beta pruning?,Understand,0.996,1.0,0
+Q028,test,3,Apply,direct,How does the minimax algorithm choose a move?,Apply,0.569,1.0,0
+Q029,dev,3,Apply,direct,How do I use expectiminimax for a game with dice such as backgammon?,Apply,0.996,1.0,0
+Q030,test,3,Apply,direct,"Given a small two-ply game tree, how do I compute the minimax value of the root?",Apply,0.995,1.0,0
+Q031,dev,3,Understand,direct,Why do chess programs cut off the search and use an evaluation function instead of searching to the end of the game?,Understand,0.985,1.0,0
+Q032,test,3,Analyze,direct,How does Monte Carlo tree search differ from alpha-beta search?,Analyze,0.976,1.0,0
+Q033,dev,3,Evaluate,direct,Is Monte Carlo tree search a better choice than alpha-beta for Go? Why?,Evaluate,0.996,1.0,0
+Q034,test,3,Understand,direct,"How good are game-search algorithms really, and what are their main limitations?",Understand,0.885,1.0,0
+Q035,dev,3,Apply,direct,How could I adapt game search to a card game where I cannot see my opponent's cards?,Apply,0.567,1.0,0
+Q036,test,3,Create,direct,How would I design an evaluation function for a board game like checkers?,Create,0.994,1.0,0
+Q037,dev,4,Remember,direct,What is a knowledge base?,Remember,0.998,1.0,0
+Q038,test,4,Remember,direct,What is a Horn clause?,Remember,0.997,1.0,0
+Q039,dev,4,Remember,direct,What does entailment mean in logic?,Remember,0.997,1.0,0
+Q040,test,4,Apply,direct,How does resolution prove that a sentence follows from a knowledge base?,Apply,0.609,1.0,0
+Q041,dev,4,Analyze,direct,"In the wumpus world, how can the agent work out from its percepts that a square is safe?",Analyze,0.721,1.0,0
+Q042,test,4,Apply,direct,How do I convert a logical sentence into conjunctive normal form?,Apply,0.99,1.0,0
+Q043,dev,4,Analyze,direct,How do model checking and theorem proving differ as ways to do logical inference?,Analyze,0.993,1.0,0
+Q044,test,4,Understand,direct,What is the difference between forward chaining and backward chaining?,Understand,0.957,1.0,0
+Q045,dev,4,Evaluate,direct,"Is propositional logic a good way to build an agent for the wumpus world, or does it have serious limits?",Evaluate,0.998,1.0,0
+Q046,test,4,Evaluate,direct,When would you choose WalkSAT instead of DPLL to check satisfiability?,Evaluate,0.959,1.0,0
+Q047,dev,4,Create,direct,How would I write a small knowledge base in propositional logic for a simple home alarm system?,Create,0.993,1.0,0
+Q048,test,4,Apply,direct,How could I use propositional inference to make a plan for an agent?,Apply,0.988,1.0,0
+Q049,dev,5,Remember,direct,What is a prior probability?,Remember,0.997,1.0,0
+Q050,test,5,Remember,direct,What is Bayes' rule?,Remember,0.998,1.0,0
+Q051,dev,5,Remember,direct,What does it mean for two random variables to be independent?,Remember,0.943,1.0,0
+Q052,test,5,Understand,direct,Why do we need probability theory instead of only logic to deal with uncertainty?,Understand,0.996,1.0,0
+Q053,dev,5,Apply,direct,"If a medical test is quite accurate but the disease is rare, how do I compute the chance of having the disease after a positive result?",Apply,0.985,1.0,0
+Q054,test,5,Apply,direct,How do I compute a conditional probability from a full joint distribution?,Apply,0.996,1.0,0
+Q055,dev,5,Analyze,direct,How is conditional independence different from full independence?,Analyze,0.882,1.0,0
+Q056,test,5,Understand,direct,"Why does a naive Bayes model make the calculation easier, and what assumption is behind it?",Understand,0.992,1.0,0
+Q057,dev,5,Evaluate,direct,Are the axioms of probability reasonable? Why should a rational agent follow them?,Evaluate,0.918,1.0,0
+Q058,test,5,Evaluate,direct,"Is the naive Bayes assumption realistic for text classification, and does it still work well?",Evaluate,0.998,1.0,0
+Q059,dev,5,Create,direct,How would I set up probabilistic reasoning in the wumpus world to decide which square is safest to move to?,Create,0.565,1.0,0
+Q060,test,5,Create,direct,How could I build a naive Bayes spam filter for my e-mail?,Create,0.971,1.0,0
+Q061,dev,6,Remember,direct,What is a Bayesian network?,Remember,0.997,1.0,0
+Q062,test,6,Remember,direct,What is a conditional probability table?,Remember,0.997,1.0,0
+Q063,dev,6,Understand,direct,How does variable elimination make inference faster?,Understand,0.986,1.0,0
+Q064,test,6,Remember,direct,What does the Markov blanket of a node mean?,Remember,0.995,1.0,0
+Q065,dev,6,Apply,direct,How do I compute the probability of a burglary given that both John and Mary call?,Apply,0.992,1.0,0
+Q066,test,6,Apply,direct,How do I use rejection sampling to estimate a probability in a Bayesian network?,Apply,0.995,1.0,0
+Q067,dev,6,Understand,direct,What is the difference between exact and approximate inference in Bayesian networks?,Understand,0.493,1.0,0
+Q068,test,6,Analyze,direct,How do likelihood weighting and Gibbs sampling differ?,Analyze,0.976,1.0,0
+Q069,dev,6,Evaluate,direct,"Is exact inference always feasible in a Bayesian network, or should we sometimes use sampling instead?",Evaluate,0.997,1.0,0
+Q070,test,6,Understand,direct,Why is a causal network more useful than an ordinary Bayesian network for predicting the effect of an action?,Understand,0.991,1.0,0
+Q071,dev,6,Apply,direct,"How could I model a mix of continuous and discrete variables, such as harvest and price, in a Bayesian network?",Apply,0.914,1.0,0
+Q072,test,6,Create,direct,How would I build a Bayesian network to diagnose why my car does not start?,Create,0.987,1.0,0
+Q073,dev,7,Remember,direct,What is a Markov decision process?,Remember,0.997,1.0,0
+Q074,test,7,Remember,direct,What is a discount factor?,Remember,0.997,1.0,0
+Q075,dev,7,Remember,direct,What does the Bellman equation say?,Remember,0.996,1.0,0
+Q076,test,7,Remember,direct,What is a policy in a Markov decision process?,Remember,0.997,1.0,0
+Q077,dev,7,Apply,direct,How do I carry out one step of value iteration on a small grid world?,Apply,0.995,1.0,0
+Q078,test,7,Apply,direct,How do I compute the utility of a sequence of rewards when future rewards are discounted?,Apply,0.994,1.0,0
+Q079,dev,7,Analyze,direct,How does a POMDP differ from an ordinary MDP?,Analyze,0.993,1.0,0
+Q080,test,7,Analyze,direct,How is value iteration different from policy iteration?,Analyze,0.665,1.0,0
+Q081,dev,7,Evaluate,direct,"Is policy iteration faster than value iteration, and when would you choose one over the other?",Evaluate,0.994,1.0,0
+Q082,test,7,Evaluate,direct,"Is the Gittins index a good way to solve bandit problems, and what are its limits?",Evaluate,0.998,1.0,0
+Q083,dev,7,Apply,direct,How would I model a robot moving on a grid with a slippery floor as an MDP?,Apply,0.96,1.0,0
+Q084,test,7,Create,direct,How would I design a strategy for choosing between several slot machines to win the most money?,Create,0.994,1.0,0
+Q085,dev,8,Remember,direct,What is Q-learning?,Remember,0.997,1.0,0
+Q086,test,8,Remember,direct,What is reinforcement learning?,Remember,0.997,1.0,0
+Q087,dev,8,Apply,direct,How does temporal-difference learning update its utility estimates?,Apply,0.625,1.0,0
+Q088,test,8,Analyze,direct,What is the trade-off between exploration and exploitation?,Analyze,0.994,1.0,0
+Q089,dev,8,Apply,direct,How do I estimate the utility of each state with direct utility estimation from a few trials?,Apply,0.961,1.0,0
+Q090,test,8,Apply,direct,How do I update a Q-value after one observed transition with the TD Q-learning rule?,Apply,0.996,1.0,0
+Q091,dev,8,Analyze,direct,How does SARSA differ from Q-learning?,Analyze,0.993,1.0,0
+Q092,test,8,Understand,direct,What is the difference between passive and active reinforcement learning?,Understand,0.732,1.0,0
+Q093,dev,8,Analyze,direct,Is model-based learning (adaptive dynamic programming) better than model-free TD learning? What are the trade-offs?,Analyze,0.871,1.0,0
+Q094,test,8,Evaluate,direct,"Is reward shaping a safe idea, or can it push the agent into the wrong behaviour?",Evaluate,0.998,1.0,0
+Q095,dev,8,Apply,direct,How could I teach a robot a task by showing it demonstrations instead of giving it rewards?,Apply,0.988,1.0,0
+Q096,test,8,Create,direct,How would I design a reinforcement learning agent that learns to play a simple video game?,Create,0.994,1.0,0
+Q001,dev,1,Remember,direct rewritten,"What does Performance, Efficiency, Accuracy, and Scalability stand for when describing a task environment?",Remember,0.996,1.0,0
+Q002,test,1,Remember,direct rewritten,What is the Turing test?,Remember,0.996,1.0,0
+Q003,dev,1,Understand,direct rewritten,Why doesn't a rational agent need to be omniscient?,Understand,0.994,1.0,0
+Q004,test,1,Understand,direct rewritten,What does it mean for an agent to be rational?,Remember,0.994,0.0,-1
+Q005,dev,1,Analyze,direct rewritten,"How would I classify a crossword puzzle environment as fully observable, deterministic, static, and discrete?",Analyze,0.98,1.0,0
+Q006,test,1,Apply,direct rewritten,"How would I design a Performance, Effectiveness, Affordability, Suitability (PEAS) description for a self-driving taxi?",Create,0.993,0.0,3
+Q007,dev,1,Understand,direct rewritten,"Which approach, rational-agent or Turing-test, is preferred in the context of artificial intelligence?",Evaluate,0.994,0.0,3
+Q008,test,1,Analyze,direct rewritten,How do goal-based agents differ from utility-based agents?,Analyze,0.995,1.0,0
+Q009,dev,1,Evaluate,direct rewritten,"Which are more significant, the potential risks or benefits of Artificial Intelligence?",Analyze,0.973,0.0,-1
+Q010,test,1,Evaluate,direct rewritten,"Which is better, giving an AI system a fixed objective to maximize or not maximizing? What could go wrong if I do that?",Evaluate,0.782,1.0,0
+Q011,dev,1,Create,direct rewritten,How would I design an agent architecture that combines quick reflex responses with slower deliberate planning?,Create,0.994,1.0,0
+Q012,test,1,Create,direct rewritten,How would I design a learning agent for a game like chess?,Create,0.994,1.0,0
+Q013,dev,2,Remember,direct rewritten,What does it mean for a heuristic to be admissible?,Remember,0.995,1.0,0
+Q014,test,2,Remember,direct rewritten,What is a heuristic function?,Remember,0.997,1.0,0
+Q015,dev,2,Understand,direct rewritten,How does iterative deepening search work?,Understand,0.739,1.0,0
+Q016,test,2,Understand,direct rewritten,Why does uniform-cost search find the cheapest path?,Understand,0.995,1.0,0
+Q017,dev,2,Understand,direct rewritten,"If a breadth-first search has a branching factor of 10 and the solution is at a depth of 5, roughly how many nodes will it generate?",Analyze,0.807,0.0,2
+Q018,test,2,Apply,direct rewritten,How do I compute the Manhattan distance heuristic for an 8-puzzle state?,Apply,0.996,1.0,0
+Q019,dev,2,Analyze,direct rewritten,How is greedy best-first search different from A star search?,Analyze,0.83,1.0,0
+Q020,test,2,Analyze,direct rewritten,What is the difference between breadth-first search and depth-first search?,Analyze,0.546,1.0,0
+Q021,dev,2,Evaluate,direct rewritten,Which uninformed search strategy would you recommend when memory is limited and the solution depth is unknown?,Evaluate,0.995,1.0,0
+Q022,test,2,Evaluate,direct rewritten,"Which is better, A* or another search algorithm, in certain problem situations?",Evaluate,0.981,1.0,0
+Q023,dev,2,Create,direct rewritten,"How would I formulate route finding in my city as a search problem with states, actions, goal, and costs?",Create,0.991,1.0,0
+Q024,test,2,Create,direct rewritten,How can I design an admissible heuristic for a new puzzle by relaxing its rules?,Create,0.994,1.0,0
+Q025,dev,3,Remember,direct rewritten,What is alpha-beta pruning?,Remember,0.998,1.0,0
+Q026,test,3,Remember,direct rewritten,What is a zero-sum game?,Remember,0.997,1.0,0
+Q027,dev,3,Understand,direct rewritten,Why does the order of moves matter for alpha-beta pruning?,Understand,0.996,1.0,0
+Q028,test,3,Apply,direct rewritten,How does the Minimax algorithm choose a move?,Apply,0.569,1.0,0
+Q029,dev,3,Apply,direct rewritten,"How would I design an ExpectiMinimax algorithm for a game that involves dice, such as Backgammon?",Create,0.993,0.0,3
+Q030,test,3,Apply,direct rewritten,How do I compute the minimax value of the root in a small two-ply game tree?,Apply,0.996,1.0,0
+Q031,dev,3,Understand,direct rewritten,Why do chess programs cut off the search and use an evaluation function instead of searching to the end of the game?,Understand,0.985,1.0,0
+Q032,test,3,Analyze,direct rewritten,How does Monte Carlo tree search differ from alpha-beta search?,Analyze,0.976,1.0,0
+Q033,dev,3,Evaluate,direct rewritten,"Is Monte Carlo tree search a better choice than alpha-beta for Go, and why?",Evaluate,0.998,1.0,0
+Q034,test,3,Understand,direct rewritten,"How good are game search algorithms really, and what are their main limitations?",Understand,0.899,1.0,0
+Q035,dev,3,Apply,direct rewritten,How would I adapt game search to a card game where I cannot see my opponent's cards?,Create,0.517,0.0,3
+Q036,test,3,Create,direct rewritten,How would I design an evaluation function for a board game like Checkers?,Create,0.994,1.0,0
+Q037,dev,4,Remember,direct rewritten,What is a knowledge base?,Remember,0.998,1.0,0
+Q038,test,4,Remember,direct rewritten,What is a Horn clause?,Remember,0.997,1.0,0
+Q039,dev,4,Remember,direct rewritten,What does entailment mean in logic?,Remember,0.997,1.0,0
+Q040,test,4,Apply,direct rewritten,How does resolution prove that a sentence follows from a knowledge base?,Apply,0.609,1.0,0
+Q041,dev,4,Analyze,direct rewritten,How can an agent in the Wumpus World determine if a square is safe based on its percepts?,Analyze,0.982,1.0,0
+Q042,test,4,Apply,direct rewritten,How do I convert a logical sentence into conjunctive normal form?,Apply,0.99,1.0,0
+Q043,dev,4,Analyze,direct rewritten,How do model checking and theorem proving differ as ways to do logical inference?,Analyze,0.993,1.0,0
+Q044,test,4,Understand,direct rewritten,What is the difference between forward chaining and backward chaining?,Understand,0.957,1.0,0
+Q045,dev,4,Evaluate,direct rewritten,"Is propositional logic a good way to build an agent for the Wumpus World, or does it have serious limits?",Evaluate,0.998,1.0,0
+Q046,test,4,Evaluate,direct rewritten,When would you choose WalkSAT instead of DPLL to check satisfiability?,Evaluate,0.959,1.0,0
+Q047,dev,4,Create,direct rewritten,How would I design a small knowledge base in propositional logic for a simple home alarm system?,Create,0.994,1.0,0
+Q048,test,4,Apply,direct rewritten,How can I use propositional inference to make a plan for an agent?,Apply,0.994,1.0,0
+Q049,dev,5,Remember,direct rewritten,What is a prior probability?,Remember,0.997,1.0,0
+Q050,test,5,Remember,direct rewritten,What is Bayes' rule?,Remember,0.998,1.0,0
+Q051,dev,5,Remember,direct rewritten,What does it mean for two random variables to be independent?,Remember,0.943,1.0,0
+Q052,test,5,Understand,direct rewritten,Why do we need probability theory instead of only logic to deal with uncertainty?,Understand,0.996,1.0,0
+Q053,dev,5,Apply,direct rewritten,How do I compute the chance of having the disease after a positive result if a medical test is quite accurate but the disease is rare?,Apply,0.994,1.0,0
+Q054,test,5,Apply,direct rewritten,How do I compute a conditional probability from a full joint distribution?,Apply,0.996,1.0,0
+Q055,dev,5,Analyze,direct rewritten,How is conditional independence different from full independence?,Analyze,0.882,1.0,0
+Q056,test,5,Understand,direct rewritten,"Why does a naive Bayes model make the calculation easier, and what assumption is behind its ease of calculation?",Understand,0.991,1.0,0
+Q057,dev,5,Evaluate,direct rewritten,Are the axioms of probability reasonable? Why should a rational agent follow them?,Evaluate,0.918,1.0,0
+Q058,test,5,Evaluate,direct rewritten,"Is the naive Bayes assumption realistic for text classification, and does it still work well?",Evaluate,0.998,1.0,0
+Q059,dev,5,Create,direct rewritten,How would I design probabilistic reasoning in the Wumpus World to decide which square is safest to move to?,Create,0.99,1.0,0
+Q060,test,5,Create,direct rewritten,How would I design/build a naive Bayes spam filter for my email?,Create,0.993,1.0,0
+Q061,dev,6,Remember,direct rewritten,What is a Bayesian network?,Remember,0.997,1.0,0
+Q062,test,6,Remember,direct rewritten,What is a conditional probability table?,Remember,0.997,1.0,0
+Q063,dev,6,Understand,direct rewritten,How does variable elimination make inference faster?,Understand,0.986,1.0,0
+Q064,test,6,Remember,direct rewritten,What does the Markov blanket of a node mean?,Remember,0.995,1.0,0
+Q065,dev,6,Apply,direct rewritten,How do I compute the probability of a burglary given that both John and Mary have called?,Apply,0.986,1.0,0
+Q066,test,6,Apply,direct rewritten,How do I use rejection sampling to estimate a probability in a Bayesian network?,Apply,0.995,1.0,0
+Q067,dev,6,Understand,direct rewritten,What is the difference between exact and approximate inference in Bayesian networks?,Understand,0.493,1.0,0
+Q068,test,6,Analyze,direct rewritten,How do likelihood weighting and Gibbs sampling differ?,Analyze,0.976,1.0,0
+Q069,dev,6,Evaluate,direct rewritten,"Is exact inference always feasible in a Bayesian network, or should we sometimes use sampling instead?",Evaluate,0.997,1.0,0
+Q070,test,6,Understand,direct rewritten,"Which is more useful, a causal network or an ordinary Bayesian network, for predicting the effect of an action?",Analyze,0.783,0.0,2
+Q071,dev,6,Apply,direct rewritten,"How can I model a mix of continuous and discrete variables, such as harvest and price, in a Bayesian network?",Apply,0.962,1.0,0
+Q072,test,6,Create,direct rewritten,How would I design/build a Bayesian network to diagnose why my car does not start?,Create,0.992,1.0,0
+Q073,dev,7,Remember,direct rewritten,What is a Markov decision process?,Remember,0.997,1.0,0
+Q074,test,7,Remember,direct rewritten,What is a discount factor?,Remember,0.997,1.0,0
+Q075,dev,7,Remember,direct rewritten,What does the Bellman equation say?,Remember,0.996,1.0,0
+Q076,test,7,Remember,direct rewritten,What is a policy in a Markov decision process?,Remember,0.997,1.0,0
+Q077,dev,7,Apply,direct rewritten,How do I perform one step of value iteration in a small grid world?,Apply,0.996,1.0,0
+Q078,test,7,Apply,direct rewritten,How do I compute the utility of a sequence of rewards when future rewards are discounted?,Apply,0.994,1.0,0
+Q079,dev,7,Analyze,direct rewritten,How does a Partially Observable Markov Decision Process (POMDP) differ from an ordinary Markov Decision Process (MDP)?,Analyze,0.989,1.0,0
+Q080,test,7,Analyze,direct rewritten,How is value iteration different from policy iteration?,Analyze,0.665,1.0,0
+Q081,dev,7,Evaluate,direct rewritten,"Is policy iteration faster than value iteration, and when would you choose one over the other?",Evaluate,0.994,1.0,0
+Q082,test,7,Evaluate,direct rewritten,"Is the Gittins index a good way to solve bandit problems, and what are its limitations?",Evaluate,0.998,1.0,0
+Q083,dev,7,Apply,direct rewritten,How would I design/build a Markov Decision Process (MDP) for modeling a robot moving on a grid with a slippery floor?,Create,0.993,0.0,3
+Q084,test,7,Create,direct rewritten,How would I design a strategy for choosing between several slot machines to maximize winnings?,Create,0.994,1.0,0
+Q085,dev,8,Remember,direct rewritten,What is Q-learning?,Remember,0.997,1.0,0
+Q086,test,8,Remember,direct rewritten,What is reinforcement learning?,Remember,0.997,1.0,0
+Q087,dev,8,Apply,direct rewritten,How does Temporal-Difference Learning update its utility estimates?,Apply,0.625,1.0,0
+Q088,test,8,Analyze,direct rewritten,What is the trade-off between exploration and exploitation?,Analyze,0.994,1.0,0
+Q089,dev,8,Apply,direct rewritten,How do I estimate the utility of each state with direct utility estimation from a few trials?,Apply,0.961,1.0,0
+Q090,test,8,Apply,direct rewritten,How do I update a Q-value after one observed transition using the TD Q-learning rule?,Apply,0.996,1.0,0
+Q091,dev,8,Analyze,direct rewritten,How does Sarsa differ from Q-learning?,Analyze,0.993,1.0,0
+Q092,test,8,Understand,direct rewritten,What is the difference between passive and active reinforcement learning?,Understand,0.732,1.0,0
+Q093,dev,8,Analyze,direct rewritten,"Which is better, model-based learning (adaptive dynamic programming) or model-free TD learning, and what are the trade-offs?",Analyze,0.981,1.0,0
+Q094,test,8,Evaluate,direct rewritten,"Is reward shaping a safe idea, or can it push the agent into the wrong behavior?",Evaluate,0.998,1.0,0
+Q095,dev,8,Apply,direct rewritten,How can I teach a robot a task by showing it demonstrations instead of giving it rewards?,Apply,0.993,1.0,0
+Q096,test,8,Create,direct rewritten,How would I design a reinforcement learning agent that learns to play a simple video game?,Create,0.994,1.0,0
+Q001,dev,1,Remember,student,what do the letters in peas mean? we had it in the agents lecture,Remember,0.972,1.0,0
+Q002,test,1,Remember,student,what was that turing test thing again,Understand,0.526,0.0,1
+Q003,dev,1,Understand,student,why is it ok for a rational agent to not know everything? isnt that a problem,Understand,0.993,1.0,0
+Q004,test,1,Understand,student,"i dont really get what 'rational' means for an agent, can u explain",Understand,0.994,1.0,0
+Q005,dev,1,Analyze,student,"for the crossword example how do i decide if the environment is observable, deterministic, static etc?",Apply,0.97,0.0,-1
+Q006,test,1,Apply,student,"we have to describe a self driving taxi with the performance/environment/actuators/sensors thing, how do i do that",Apply,0.92,1.0,0
+Q007,dev,1,Understand,student,why does the book go for 'acting rationally' and not just making the AI act like a human?,Understand,0.994,1.0,0
+Q008,test,1,Analyze,student,agent that has a goal vs agent that has a utility... whats the difference really,Understand,0.993,0.0,-2
+Q009,dev,1,Evaluate,student,is AI actually dangerous or is that overhyped? are the benefits worth it,Evaluate,0.995,1.0,0
+Q010,test,1,Evaluate,student,if we just tell an AI to maximise one objective what could go wrong with that,Understand,0.893,0.0,-3
+Q011,dev,1,Create,student,how would i build an agent that can react fast but also plan ahead when it has time,Create,0.993,1.0,0
+Q012,test,1,Create,student,"i want to make a chess agent that gets better by itself, what parts does it need",Create,0.962,1.0,0
+Q013,dev,2,Remember,student,"my heuristic has to be admissible, what does that even mean",Understand,0.976,0.0,1
+Q014,test,2,Remember,student,what is a heuristic in search exactly,Remember,0.975,1.0,0
+Q015,dev,2,Understand,student,how does the search that keeps increasing the depth limit work,Understand,0.988,1.0,0
+Q016,test,2,Understand,student,why does the search that always expands the cheapest path so far end up with the cheapest solution,Understand,0.993,1.0,0
+Q017,dev,2,Understand,student,"bfs with 10 children per node and the goal at depth 5, how many nodes is that roughly",Understand,0.932,1.0,0
+Q018,test,2,Apply,student,how do i calculate the sum of distances of the tiles for the 8 puzzle,Apply,0.99,1.0,0
+Q019,dev,2,Analyze,student,"greedy search vs a star, whats the actual difference",Understand,0.99,0.0,-2
+Q020,test,2,Analyze,student,"whats the actual difference between bfs and dfs, they both just visit nodes??",Understand,0.96,0.0,-2
+Q021,dev,2,Evaluate,student,"my computer doesnt have much memory and i dont know how deep the solution is, which blind search should i use",Understand,0.9,0.0,-3
+Q022,test,2,Evaluate,student,is a* always the best? are there cases where you shouldnt use it,Evaluate,0.992,1.0,0
+Q023,dev,2,Create,student,how do i turn finding a route in my city into a search problem? like what are the states and actions,Analyze,0.728,0.0,-2
+Q024,test,2,Create,student,how do i come up with a heuristic for a new puzzle that never overestimates? someone said remove some rules,Create,0.993,1.0,0
+Q025,dev,3,Remember,student,what is the alpha beta thing in game trees,Remember,0.878,1.0,0
+Q026,test,3,Remember,student,what does zero sum mean for games,Remember,0.976,1.0,0
+Q027,dev,3,Understand,student,why does it matter in which order the moves are checked when pruning,Understand,0.996,1.0,0
+Q028,test,3,Apply,student,how does minimax decide what move to play,Understand,0.982,0.0,-1
+Q029,dev,3,Apply,student,how do i handle dice in game search like in backgammon,Apply,0.921,1.0,0
+Q030,test,3,Apply,student,"i have a small game tree with two levels, how do i get the value at the top",Apply,0.873,1.0,0
+Q031,dev,3,Understand,student,why dont chess engines just search until the game ends? why the scoring function,Understand,0.995,1.0,0
+Q032,test,3,Analyze,student,"monte carlo tree search vs alpha beta, how are they different",Understand,0.979,0.0,-2
+Q033,dev,3,Evaluate,student,"why do go programs use monte carlo instead of alpha beta, is it really better",Understand,0.996,0.0,-3
+Q034,test,3,Understand,student,are game search algorithms actually that good? whats wrong with them,Understand,0.751,1.0,0
+Q035,dev,3,Apply,student,how would game search even work for cards when you cant see what the other player has,Understand,0.961,0.0,-1
+Q036,test,3,Create,student,how do i make a function that scores a checkers position,Apply,0.993,0.0,-3
+Q037,dev,4,Remember,student,what is a KB in logic agents,Remember,0.993,1.0,0
+Q038,test,4,Remember,student,what is a horn clause,Remember,0.993,1.0,0
+Q039,dev,4,Remember,student,"what does it mean that one sentence 'follows' from another, the |= symbol",Understand,0.981,0.0,1
+Q040,test,4,Apply,student,how does resolution actually prove something,Understand,0.994,0.0,-1
+Q041,dev,4,Analyze,student,in the wumpus game how does the agent know a square is safe from breeze and stench,Understand,0.974,0.0,-2
+Q042,test,4,Apply,student,"how do i get a sentence into cnf, the and of ors form",Apply,0.988,1.0,0
+Q043,dev,4,Analyze,student,"checking all models vs proving with rules, whats the difference",Understand,0.993,0.0,-2
+Q044,test,4,Understand,student,forward vs backward chaining?,Understand,0.53,1.0,0
+Q045,dev,4,Evaluate,student,is propositional logic actually good enough for the wumpus agent or does it break down,Evaluate,0.87,1.0,0
+Q046,test,4,Evaluate,student,when should i use the random local search sat solver instead of the backtracking one,Understand,0.864,0.0,-3
+Q047,dev,4,Create,student,how would i write rules in propositional logic for a simple house alarm,Apply,0.96,0.0,-3
+Q048,test,4,Apply,student,can logic be used to make a plan for the agent? how,Apply,0.846,1.0,0
+Q049,dev,5,Remember,student,"what is a prior, like in probability",Remember,0.985,1.0,0
+Q050,test,5,Remember,student,what is bayes rule,Remember,0.994,1.0,0
+Q051,dev,5,Remember,student,what does independent mean for two variables,Remember,0.906,1.0,0
+Q052,test,5,Understand,student,"why cant we just use logic when things are uncertain, why probability",Understand,0.995,1.0,0
+Q053,dev,5,Apply,student,"the test is 99% accurate but the disease is rare, so what are my chances if i test positive? how do i calculate that",Apply,0.979,1.0,0
+Q054,test,5,Apply,student,how do i get P(a|b) from the big joint probability table,Apply,0.976,1.0,0
+Q055,dev,5,Analyze,student,"conditional independence vs normal independence, i keep mixing them up",Understand,0.83,0.0,-2
+Q056,test,5,Understand,student,"why is naive bayes so much easier to compute, whats the trick",Understand,0.996,1.0,0
+Q057,dev,5,Evaluate,student,"why should anyone follow the probability axioms, are they even reasonable",Understand,0.994,0.0,-3
+Q058,test,5,Evaluate,student,"naive bayes assumes words are independent which is obviously wrong, so why does it still work for text",Understand,0.994,0.0,-3
+Q059,dev,5,Create,student,how do i use probabilities in wumpus world to pick the least risky square,Apply,0.996,0.0,-3
+Q060,test,5,Create,student,how would i build a spam filter with naive bayes,Apply,0.632,0.0,-3
+Q061,dev,6,Remember,student,what is a bayes net,Remember,0.995,1.0,0
+Q062,test,6,Remember,student,what is a cpt in bayesian networks,Remember,0.992,1.0,0
+Q063,dev,6,Understand,student,how does variable elimination make inference faster,Understand,0.993,1.0,0
+Q064,test,6,Remember,student,what does markov blanket mean,Remember,0.924,1.0,0
+Q065,dev,6,Apply,student,how do i calculate P(burglary) when john and mary both call,Apply,0.975,1.0,0
+Q066,test,6,Apply,student,how does rejection sampling work in a bayes net,Understand,0.991,0.0,-1
+Q067,dev,6,Understand,student,exact vs approximate inference in bayes nets?,Evaluate,0.724,0.0,3
+Q068,test,6,Analyze,student,"likelihood weighting vs gibbs sampling, whats different",Understand,0.98,0.0,-2
+Q069,dev,6,Evaluate,student,can we always do exact inference in a bayes net or do we need sampling sometimes,Understand,0.996,0.0,-3
+Q070,test,6,Understand,student,why do we need causal networks if we already have bayes nets,Understand,0.996,1.0,0
+Q071,dev,6,Apply,student,how do i put continuous stuff like price into a bayes net together with discrete variables,Apply,0.917,1.0,0
+Q072,test,6,Create,student,how would i build a bayes net for figuring out why my car wont start,Create,0.958,1.0,0
+Q073,dev,7,Remember,student,what is an mdp,Remember,0.994,1.0,0
+Q074,test,7,Remember,student,what is gamma in mdps,Remember,0.988,1.0,0
+Q075,dev,7,Remember,student,what is the bellman equation saying in normal words,Understand,0.851,0.0,1
+Q076,test,7,Remember,student,what is a policy in an mdp,Remember,0.991,1.0,0
+Q077,dev,7,Apply,student,how do i do one round of value iteration on a grid world,Apply,0.995,1.0,0
+Q078,test,7,Apply,student,how do i add up rewards over time when later ones count less,Analyze,0.67,0.0,1
+Q079,dev,7,Analyze,student,whats a pomdp and how is it different from a normal mdp,Understand,0.815,0.0,-2
+Q080,test,7,Analyze,student,value iteration vs policy iteration?,Evaluate,0.943,0.0,1
+Q081,dev,7,Evaluate,student,"which one is faster, value iteration or policy iteration? when do i pick which",Remember,0.415,0.0,-4
+Q082,test,7,Evaluate,student,is the gittins index thing actually a good way to solve bandits,Understand,0.929,0.0,-3
+Q083,dev,7,Apply,student,how do i model a robot on a slippery grid as an mdp,Apply,0.994,1.0,0
+Q084,test,7,Create,student,if there are a few slot machines how do i decide which one to play to win the most,Apply,0.812,0.0,-3
+Q085,dev,8,Remember,student,what is q learning,Remember,0.985,1.0,0
+Q086,test,8,Remember,student,what is reinforcement learning,Remember,0.991,1.0,0
+Q087,dev,8,Apply,student,how does td learning update the values,Understand,0.974,0.0,-1
+Q088,test,8,Analyze,student,"explore vs exploit, whats the tradeoff",Apply,0.866,0.0,-1
+Q089,dev,8,Apply,student,how do i estimate the value of each state just by averaging over a few runs,Analyze,0.831,0.0,1
+Q090,test,8,Apply,student,how do i update a q value after one step,Apply,0.987,1.0,0
+Q091,dev,8,Analyze,student,"sarsa vs q learning, arent they the same update rule?",Understand,0.711,0.0,-2
+Q092,test,8,Understand,student,passive vs active rl?,Evaluate,0.429,0.0,3
+Q093,dev,8,Analyze,student,should i learn a model of the environment or just do td learning? which is better,Evaluate,0.998,0.0,1
+Q094,test,8,Evaluate,student,can giving extra rewards to help the agent learn backfire,Apply,0.918,0.0,-2
+Q095,dev,8,Apply,student,can a robot learn a task by watching me do it instead of getting rewards,Apply,0.805,1.0,0
+Q096,test,8,Create,student,how would i make an rl agent that learns to play a simple video game,Apply,0.829,0.0,-3
+Q001,dev,1,Remember,student rewritten,"What do the letters in PEAS mean, as mentioned in an Agents lecture?",Remember,0.964,1.0,0
+Q002,test,1,Remember,student rewritten,What is the Turing Test again?,Remember,0.996,1.0,0
+Q003,dev,1,Understand,student rewritten,"Why is it okay for a rational agent not to know everything, isn't that a problem?",Understand,0.993,1.0,0
+Q004,test,1,Understand,student rewritten,"What does ""rational"" mean in the context of an artificial intelligence agent?",Remember,0.997,0.0,-1
+Q005,dev,1,Analyze,student rewritten,"How do I decide if an environment is observable, deterministic, and static in a crossword example?",Analyze,0.506,1.0,0
+Q006,test,1,Apply,student rewritten,"How would I design a self-driving taxi system including its performance, environment, actuators, and sensors?",Create,0.994,0.0,3
+Q007,dev,1,Understand,student rewritten,"Why does the book go for ""acting rationally"" instead of having the AI behave like a human?",Understand,0.993,1.0,0
+Q008,test,1,Analyze,student rewritten,What is the main difference between an agent with a goal and an agent with a utility?,Analyze,0.866,1.0,0
+Q009,dev,1,Evaluate,student rewritten,"Is artificial intelligence actually dangerous, or is that hype, and are its benefits worth it?",Evaluate,0.997,1.0,0
+Q010,test,1,Evaluate,student rewritten,"If we just tell an AI to maximize one objective, what could go wrong with that?",Create,0.425,0.0,1
+Q011,dev,1,Create,student rewritten,How would I design/build an agent that can react quickly but also plan ahead when it has time?,Create,0.994,1.0,0
+Q012,test,1,Create,student rewritten,What parts would a self-improving chess agent need?,Create,0.715,1.0,0
+Q013,dev,2,Remember,student rewritten,What does it mean for a heuristic in AI to be admissible?,Remember,0.991,1.0,0
+Q014,test,2,Remember,student rewritten,What is a heuristic in search exactly?,Remember,0.998,1.0,0
+Q015,dev,2,Understand,student rewritten,How does the search algorithm that keeps increasing the depth limit work?,Understand,0.919,1.0,0
+Q016,test,2,Understand,student rewritten,Why does the algorithm that always expands the cheapest path so far end up with the cheapest solution?,Understand,0.99,1.0,0
+Q017,dev,2,Understand,student rewritten,How many nodes are there in a Breadth-First Search (BFS) tree with 10 children per node and the goal at depth 5?,Remember,0.529,0.0,-1
+Q018,test,2,Apply,student rewritten,How do I calculate the sum of distances of the tiles for the 8-puzzle?,Apply,0.996,1.0,0
+Q019,dev,2,Analyze,student rewritten,What is the actual difference between Greedy Search and A*?,Understand,0.845,0.0,-2
+Q020,test,2,Analyze,student rewritten,"What is the actual difference between Breadth-First Search (BFS) and Depth-First Search (DFS), as they both seem to simply visit nodes?",Analyze,0.96,1.0,0
+Q021,dev,2,Evaluate,student rewritten,Which blind search algorithm should I use when my computer has limited memory?,Evaluate,0.578,1.0,0
+Q022,test,2,Evaluate,student rewritten,"Is asterisk (*) always the best, and are there cases where you shouldn't use it?",Evaluate,0.997,1.0,0
+Q023,dev,2,Create,student rewritten,"How would I design/build a search problem for finding a route in my city, including defining the states and actions?",Create,0.993,1.0,0
+Q024,test,2,Create,student rewritten,"How do I come up with a heuristic for a new puzzle that never overestimates, and what is one approach to achieve this by removing some rules?",Create,0.992,1.0,0
+Q025,dev,3,Remember,student rewritten,What is the Alpha-Beta thing in game trees?,Remember,0.996,1.0,0
+Q026,test,3,Remember,student rewritten,"What does ""zero-sum"" mean in the context of games?",Remember,0.995,1.0,0
+Q027,dev,3,Understand,student rewritten,Why does it matter in what order the moves are checked when pruning?,Understand,0.996,1.0,0
+Q028,test,3,Apply,student rewritten,How does Minimax decide which move to make?,Analyze,0.483,0.0,1
+Q029,dev,3,Apply,student rewritten,"How do I handle dice rolls in game searching, like in Backgammon?",Apply,0.995,1.0,0
+Q030,test,3,Apply,student rewritten,How do I access the value at the top of a small game tree with two levels?,Apply,0.995,1.0,0
+Q031,dev,3,Understand,student rewritten,"Why don't chess engines just search until the game ends, and what is the purpose of the scoring function?",Understand,0.991,1.0,0
+Q032,test,3,Analyze,student rewritten,How are Monte Carlo Tree Search and Alpha-Beta different?,Analyze,0.873,1.0,0
+Q033,dev,3,Evaluate,student rewritten,Why do Go programs use Monte Carlo instead of Alpha-Beta? Is it really better?,Understand,0.988,0.0,-3
+Q034,test,3,Understand,student rewritten,Are game search algorithms actually that good? What's wrong with them?,Evaluate,0.71,0.0,3
+Q035,dev,3,Apply,student rewritten,How would game searching even work for cards when you can't see what the other player has?,Understand,0.88,0.0,-1
+Q036,test,3,Create,student rewritten,How would I design a function that scores a Checkers position?,Create,0.994,1.0,0
+Q037,dev,4,Remember,student rewritten,What is a Knowledge Base (KB) in logic agents?,Remember,0.997,1.0,0
+Q038,test,4,Remember,student rewritten,What is a Horn clause?,Remember,0.997,1.0,0
+Q039,dev,4,Remember,student rewritten,"What does it mean when one sentence ""follows"" from another, using the |= symbol?",Remember,0.533,1.0,0
+Q040,test,4,Apply,student rewritten,How does resolution actually prove something?,Understand,0.993,0.0,-1
+Q041,dev,4,Analyze,student rewritten,"In the Wumpus Game, how does the agent know a square is safe from both Breeze and Stench?",Analyze,0.519,1.0,0
+Q042,test,4,Apply,student rewritten,How do I convert a sentence into Conjunctive Normal Form (CNF) in the AND-OF-ORs form?,Apply,0.97,1.0,0
+Q043,dev,4,Analyze,student rewritten,What is the difference between checking all models and proving with rules?,Understand,0.952,0.0,-2
+Q044,test,4,Understand,student rewritten,What is the difference between forward and backward chaining?,Understand,0.956,1.0,0
+Q045,dev,4,Evaluate,student rewritten,"Is propositional logic actually good enough for the Wumpus Agent, or does it break down?",Evaluate,0.997,1.0,0
+Q046,test,4,Evaluate,student rewritten,When should I use the Random Local Search SAT solver instead of the Backtracking one?,Evaluate,0.622,1.0,0
+Q047,dev,4,Create,student rewritten,How would I design/write rules in propositional logic for a simple house alarm?,Create,0.983,1.0,0
+Q048,test,4,Apply,student rewritten,"Can logic be used to make a plan for an agent, and if so, how?",Apply,0.884,1.0,0
+Q049,dev,5,Remember,student rewritten,"What is a priori, like in probability?",Remember,0.996,1.0,0
+Q050,test,5,Remember,student rewritten,What is Bayes' rule?,Remember,0.998,1.0,0
+Q051,dev,5,Remember,student rewritten,"What does ""independent"" mean when referring to two variables?",Remember,0.996,1.0,0
+Q052,test,5,Understand,student rewritten,"Why can't we just use logic when things are uncertain, why do we need probability?",Understand,0.993,1.0,0
+Q053,dev,5,Apply,student rewritten,What are my chances of having the disease if I test positive given a 99% accurate test and a rare disease? How can I calculate this probability?,Apply,0.979,1.0,0
+Q054,test,5,Apply,student rewritten,How do I get P(a|b) from a big joint probability table?,Apply,0.995,1.0,0
+Q055,dev,5,Analyze,student rewritten,What is the difference between conditional independence and normal independence?,Understand,0.633,0.0,-2
+Q056,test,5,Understand,student rewritten,"Why is Naive Bayes so much easier to compute, what's the trick?",Understand,0.995,1.0,0
+Q057,dev,5,Evaluate,student rewritten,"Why should anyone follow the probability axioms, are they even reasonable?",Understand,0.982,0.0,-3
+Q058,test,5,Evaluate,student rewritten,Why does Naive Bayes assume that words are independent in text classification despite being obviously incorrect?,Understand,0.966,0.0,-3
+Q059,dev,5,Create,student rewritten,How do I use probabilities in Wumpus World to pick the least risky square?,Apply,0.996,0.0,-3
+Q060,test,5,Create,student rewritten,How would I design/build a spam filter using Naive Bayes?,Create,0.993,1.0,0
+Q061,dev,6,Remember,student rewritten,What is a Bayesian network?,Remember,0.997,1.0,0
+Q062,test,6,Remember,student rewritten,What is a Conditional Probability Table (CPT) in Bayesian Networks?,Remember,0.997,1.0,0
+Q063,dev,6,Understand,student rewritten,How does variable elimination make inference faster?,Understand,0.986,1.0,0
+Q064,test,6,Remember,student rewritten,What does Markov blanket mean?,Remember,0.996,1.0,0
+Q065,dev,6,Apply,student rewritten,How do I calculate P(burglary) when John and Mary both call?,Apply,0.996,1.0,0
+Q066,test,6,Apply,student rewritten,How does rejection sampling work in a Bayesian network?,Understand,0.983,0.0,-1
+Q067,dev,6,Understand,student rewritten,What is the difference between exact and approximate inference in Bayesian networks?,Understand,0.493,1.0,0
+Q068,test,6,Analyze,student rewritten,What is the difference between likelihood weighting and Gibbs sampling?,Understand,0.948,0.0,-2
+Q069,dev,6,Evaluate,student rewritten,"Can we always perform exact inference in a Bayesian network, or do we need to use sampling sometimes?",Understand,0.476,0.0,-3
+Q070,test,6,Understand,student rewritten,Why do we need causal networks if we already have Bayesian networks?,Understand,0.996,1.0,0
+Q071,dev,6,Apply,student rewritten,"How do I represent continuous data, such as price, in a Bayesian network along with discrete variables?",Apply,0.989,1.0,0
+Q072,test,6,Create,student rewritten,How would I design/build a Bayesian network for determining the reason why my car won't start?,Create,0.993,1.0,0
+Q073,dev,7,Remember,student rewritten,What is a Markov Decision Process?,Remember,0.997,1.0,0
+Q074,test,7,Remember,student rewritten,What is Gamma in Markov Decision Processes?,Remember,0.997,1.0,0
+Q075,dev,7,Remember,student rewritten,What is the Bellman equation saying in normal words?,Remember,0.878,1.0,0
+Q076,test,7,Remember,student rewritten,What is a policy in a Markov Decision Process?,Remember,0.997,1.0,0
+Q077,dev,7,Apply,student rewritten,How do I perform one round of Value Iteration on a Grid World?,Apply,0.996,1.0,0
+Q078,test,7,Apply,student rewritten,How do I add up rewards over time when later ones count less?,Analyze,0.495,0.0,1
+Q079,dev,7,Analyze,student rewritten,What is a POMDP and how is it different from a normal MDP?,Remember,0.876,0.0,-3
+Q080,test,7,Analyze,student rewritten,What is the difference between value iteration and policy iteration?,Understand,0.87,0.0,-2
+Q081,dev,7,Evaluate,student rewritten,"Which one is faster, value iteration or policy iteration, and when should I choose each?",Evaluate,0.896,1.0,0
+Q082,test,7,Evaluate,student rewritten,Is the Gittins index a good way to solve multi-armed bandit problems?,Evaluate,0.998,1.0,0
+Q083,dev,7,Apply,student rewritten,How would I design a Markov Decision Process (MDP) to model a robot on a slippery grid?,Create,0.993,0.0,3
+Q084,test,7,Create,student rewritten,How would I decide which slot machine to play to maximize my chances of winning?,Create,0.586,1.0,0
+Q085,dev,8,Remember,student rewritten,What is Q-learning?,Remember,0.997,1.0,0
+Q086,test,8,Remember,student rewritten,What is reinforcement learning?,Remember,0.997,1.0,0
+Q087,dev,8,Apply,student rewritten,How does TD learning update its values?,Apply,0.818,1.0,0
+Q088,test,8,Analyze,student rewritten,What is the trade-off between exploration and exploitation in decision-making?,Analyze,0.995,1.0,0
+Q089,dev,8,Apply,student rewritten,How do I estimate the value of each state just by averaging over a few runs?,Analyze,0.723,0.0,1
+Q090,test,8,Apply,student rewritten,How do I update a Q-value after one step?,Apply,0.996,1.0,0
+Q091,dev,8,Analyze,student rewritten,Are Sarsa and Q-learning the same in terms of their update rules?,Evaluate,0.83,0.0,1
+Q092,test,8,Understand,student rewritten,What is the difference between passive and active reinforcement learning?,Understand,0.732,1.0,0
+Q093,dev,8,Analyze,student rewritten,"Which is better, learning a model of the environment or using temporal difference learning?",Evaluate,0.993,0.0,1
+Q094,test,8,Evaluate,student rewritten,Can giving extra rewards to help an agent learn backfire?,Evaluate,0.419,1.0,0
+Q095,dev,8,Apply,student rewritten,Can a robot learn a task by observing someone perform it instead of receiving rewards?,Apply,0.938,1.0,0
+Q096,test,8,Create,student rewritten,How would I design/build an RL (Reinforcement Learning) agent that learns to play a simple video game?,Create,0.993,1.0,0
