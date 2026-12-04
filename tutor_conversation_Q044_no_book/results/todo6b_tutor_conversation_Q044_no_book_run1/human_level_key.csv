@@ -1,0 +1,17 @@
+﻿item,conversation,turn,intended_level,bert_level
+1,Q044_formal_S4_partly_first,1,Understand,Analyze
+2,Q044_informal_S2_wrong_first,1,Understand,Analyze
+3,Q044_formal_S3_dont_know_first,4,Remember,Remember
+4,Q044_formal_S3_dont_know_first,5,Understand,Analyze
+5,Q044_informal_S3_dont_know_first,5,Understand,Understand
+6,Q044_informal_S3_dont_know_first,1,Understand,Analyze
+7,Q044_informal_S3_dont_know_first,3,Remember,Remember
+8,Q044_informal_S1_always_correct,1,Understand,Analyze
+9,Q044_formal_S2_wrong_first,1,Understand,Analyze
+10,Q044_formal_S3_dont_know_first,1,Understand,Analyze
+11,Q044_informal_S3_dont_know_first,4,Remember,Evaluate
+12,Q044_informal_S4_partly_first,1,Understand,Analyze
+13,Q044_formal_S3_dont_know_first,3,Remember,Remember
+14,Q044_informal_S3_dont_know_first,2,Remember,Remember
+15,Q044_formal_S1_always_correct,1,Understand,Analyze
+16,Q044_formal_S3_dont_know_first,2,Remember,Remember

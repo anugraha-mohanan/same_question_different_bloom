@@ -1,0 +1,7 @@
+[server]
+# Don't scan installed packages for code changes: avoids the
+# "Examining the path of torch.classes" message (restart the app after editing code)
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false

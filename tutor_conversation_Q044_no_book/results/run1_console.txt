@@ -1,0 +1,101 @@
+
+=== Q044_formal_S1_always_correct
+goal Understand | warm-up: What do you already know about this topic, and which related ideas from the course can you name?
+[1] Understand | BERT Analyze | Q: How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?
+    correct: Forward chaining starts with known facts and derives new ones, while backward chaining starts with a goal and works backward to find supporting premises.
+    -> verdict correct, next Understand (done)
+
+=== Q044_formal_S2_wrong_first
+goal Understand | warm-up: What do you already know about this topic, and which related ideas from the course can you name?
+[1] Understand | BERT Analyze | Q: How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?
+    wrong: Forward chaining starts with the conclusion and works backward, while backward chaining starts with the premises and moves forward.
+    -> verdict correct, next Understand (done)
+
+=== Q044_formal_S3_dont_know_first
+goal Understand | warm-up: What do you already know about this topic, and which related ideas from the course can you name?
+[1] Understand | BERT Analyze | Q: How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?
+    dont_know: I don't know.
+    -> verdict wrong, next Remember (feedback)
+[2] Remember | BERT Remember | Q: What is the primary goal of forward chaining in an inference engine?
+    dont_know: I don't know.
+    -> verdict wrong, next Remember (feedback)
+[3] Remember | BERT Remember | Q: What is the main type of rule used in forward chaining?
+    correct: Forward chaining primarily uses implication rules to derive new facts from existing ones.
+    -> verdict correct, next Remember (feedback)
+[4] Remember | BERT Remember | Q: What is the main role of the alpha-cut in backward chaining?
+    correct: The alpha-cut in backward chaining helps to focus on relevant facts by filtering out irrelevant information based on the current goal.
+    -> verdict correct, next Understand (feedback)
+[5] Understand | BERT Analyze | Q: How does the process of filtering out irrelevant information through the alpha-cut contribute to the overall efficiency of the backward chaining approach?
+    correct: The alpha-cut improves efficiency by reducing the search space, allowing backward chaining to focus on relevant facts and avoid unnecessary computations.
+    -> verdict correct, next Understand (feedback)
+[6] Understand | BERT Understand | Q: Can you now answer your own question in your own words: "What is the difference between forward chaining and backward chaining?"
+    correct: Forward chaining starts with known facts and derives new ones, while backward chaining starts with a goal and works backward to find supporting facts.
+    -> verdict correct, next Understand (done)
+
+=== Q044_formal_S4_partly_first
+goal Understand | warm-up: What do you already know about this topic, and which related ideas from the course can you name?
+[1] Understand | BERT Analyze | Q: How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?
+    partly: Forward chaining starts with known facts and moves toward the goal, while backward chaining focuses on the goal and works backward to find supporting facts.
+    -> verdict correct, next Understand (done)
+
+=== Q044_informal_S1_always_correct
+goal Understand | warm-up: What do you already know about this topic, and which related ideas from the course can you name?
+[1] Understand | BERT Analyze | Q: How do the differences in approach between forward and backward chaining affect the way an AI system searches for solutions to problems?
+    correct: Forward chaining starts with known facts and moves toward a goal, while backward chaining starts with a goal and works backward, which affects the search strategy and efficiency in solving problems.
+    -> verdict correct, next Understand (done)
+
+=== Q044_informal_S2_wrong_first
+goal Understand | warm-up: What do you already know about this topic, and which related ideas from the course can you name?
+[1] Understand | BERT Analyze | Q: How do the differences in approach between forward and backward chaining affect the way an AI system searches for solutions to problems?
+    wrong: Forward chaining starts with the goal and works backward, while backward chaining starts with the facts and moves toward the goal.
+    -> verdict correct, next Understand (done)
+
+=== Q044_informal_S3_dont_know_first
+goal Understand | warm-up: What do you already know about this topic, and which related ideas from the course can you name?
+[1] Understand | BERT Analyze | Q: How do the differences in approach between forward and backward chaining affect the way an AI system searches for solutions to problems?
+    dont_know: I don't know.
+    -> verdict wrong, next Remember (feedback)
+[2] Remember | BERT Remember | Q: What is the primary goal of forward chaining in an AI system?
+    dont_know: I don't know.
+    -> verdict wrong, next Remember (feedback)
+[3] Remember | BERT Remember | Q: What is the general approach used by AI systems when using forward chaining?
+    correct: Forward chaining starts with known facts and applies rules to derive new facts until a goal is reached.
+    -> verdict correct, next Remember (feedback)
+[4] Remember | BERT Evaluate | Q: What is an example of a type of problem that might be well-suited for using forward chaining in an AI system?
+    correct: Forward chaining is well-suited for problems like diagnosing faults in a system, where you start with known symptoms and apply rules to identify the root cause.
+    -> verdict correct, next Understand (feedback)
+[5] Understand | BERT Understand | Q: Can you describe why forward chaining might be more effective than backward chaining in this type of problem-solving scenario?
+    correct: Forward chaining is more effective in fault diagnosis because it systematically applies known facts and rules to reach a conclusion, which aligns well with the process of identifying root causes from symptoms.
+    -> verdict correct, next Understand (feedback)
+[6] Understand | BERT Understand | Q: Can you now answer your own question in your own words: "forward vs backward chaining?"
+    correct: Forward chaining starts with known facts and moves toward a goal, while backward chaining starts with a hypothesis and works backward to find supporting evidence.
+    -> verdict correct, next Understand (done)
+
+=== Q044_informal_S4_partly_first
+goal Understand | warm-up: What do you already know about this topic, and which related ideas from the course can you name?
+[1] Understand | BERT Analyze | Q: How do the differences in approach between forward and backward chaining affect the way an AI system searches for solutions to problems?
+    partly: Forward chaining starts with known facts and moves toward a goal, while backward chaining works backward from a hypothesis.
+    -> verdict correct, next Understand (done)
+
+RUN todo6b_tutor_conversation_Q044_no_book_run1  started 2026-12-02T19:04:33  finished 2026-12-02T19:49:49
+
+Q044_formal_S1_always_correct: stopped = finished; levels asked = Understand
+Q044_formal_S2_wrong_first: stopped = finished; levels asked = Understand
+Q044_formal_S3_dont_know_first: stopped = finished; levels asked = Understand -> Remember -> Remember -> Remember -> Understand -> Understand
+Q044_formal_S4_partly_first: stopped = finished; levels asked = Understand
+Q044_informal_S1_always_correct: stopped = finished; levels asked = Understand
+Q044_informal_S2_wrong_first: stopped = finished; levels asked = Understand
+Q044_informal_S3_dont_know_first: stopped = finished; levels asked = Understand -> Remember -> Remember -> Remember -> Understand -> Understand
+Q044_informal_S4_partly_first: stopped = finished; levels asked = Understand
+
+Tutor verdict = scripted answer type: 14/18
+  correct    10/10  verdicts {'correct': 10, 'partly': 0, 'wrong': 0}
+  partly     0/2  verdicts {'correct': 2, 'partly': 0, 'wrong': 0}
+  wrong      0/2  verdicts {'correct': 2, 'partly': 0, 'wrong': 0}
+  dont_know  4/4  verdicts {'correct': 0, 'partly': 0, 'wrong': 4}
+
+Classifier level of the tutor question = intended level: 6/16
+  intended Remember   5/6  classifier: {'Remember': 5, 'Evaluate': 1}
+  intended Understand 1/10  classifier: {'Understand': 1, 'Analyze': 9}
+
+After a step down: classifier level lower than the previous question: 2/2

@@ -1,0 +1,22 @@
+RUN todo6b_tutor_conversation_Q044_no_book_run1  started 2026-12-02T19:04:33  finished 2026-12-02T19:49:49
+
+Q044_formal_S1_always_correct: stopped = finished; levels asked = Understand
+Q044_formal_S2_wrong_first: stopped = finished; levels asked = Understand
+Q044_formal_S3_dont_know_first: stopped = finished; levels asked = Understand -> Remember -> Remember -> Remember -> Understand -> Understand
+Q044_formal_S4_partly_first: stopped = finished; levels asked = Understand
+Q044_informal_S1_always_correct: stopped = finished; levels asked = Understand
+Q044_informal_S2_wrong_first: stopped = finished; levels asked = Understand
+Q044_informal_S3_dont_know_first: stopped = finished; levels asked = Understand -> Remember -> Remember -> Remember -> Understand -> Understand
+Q044_informal_S4_partly_first: stopped = finished; levels asked = Understand
+
+Tutor verdict = scripted answer type: 14/18
+  correct    10/10  verdicts {'correct': 10, 'partly': 0, 'wrong': 0}
+  partly     0/2  verdicts {'correct': 2, 'partly': 0, 'wrong': 0}
+  wrong      0/2  verdicts {'correct': 2, 'partly': 0, 'wrong': 0}
+  dont_know  4/4  verdicts {'correct': 0, 'partly': 0, 'wrong': 4}
+
+Classifier level of the tutor question = intended level: 6/16
+  intended Remember   5/6  classifier: {'Remember': 5, 'Evaluate': 1}
+  intended Understand 1/10  classifier: {'Understand': 1, 'Analyze': 9}
+
+After a step down: classifier level lower than the previous question: 2/2

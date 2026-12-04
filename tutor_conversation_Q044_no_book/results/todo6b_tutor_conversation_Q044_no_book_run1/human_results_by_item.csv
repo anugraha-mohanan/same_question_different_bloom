@@ -1,0 +1,17 @@
+﻿item,conversation,turn,tutor_question,intended_level,classifier,first_labeller,second_labeller
+1,Q044_formal_S4_partly_first,1,How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?,Understand,Analyse,Analyse,Understand
+2,Q044_informal_S2_wrong_first,1,How do the differences in approach between forward and backward chaining affect the way an AI system searches for solutions to problems?,Understand,Analyse,Analyse,Analyse
+3,Q044_formal_S3_dont_know_first,4,What is the main role of the alpha-cut in backward chaining?,Remember,Remember,Understand,Remember
+4,Q044_formal_S3_dont_know_first,5,How does the process of filtering out irrelevant information through the alpha-cut contribute to the overall efficiency of the backward chaining approach?,Understand,Analyse,Analyse,Understand
+5,Q044_informal_S3_dont_know_first,5,Can you describe why forward chaining might be more effective than backward chaining in this type of problem-solving scenario?,Understand,Understand,Analyse,Evaluate
+6,Q044_informal_S3_dont_know_first,1,How do the differences in approach between forward and backward chaining affect the way an AI system searches for solutions to problems?,Understand,Analyse,Analyse,Analyse
+7,Q044_informal_S3_dont_know_first,3,What is the general approach used by AI systems when using forward chaining?,Remember,Remember,Understand,Remember
+8,Q044_informal_S1_always_correct,1,How do the differences in approach between forward and backward chaining affect the way an AI system searches for solutions to problems?,Understand,Analyse,Analyse,Analyse
+9,Q044_formal_S2_wrong_first,1,How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?,Understand,Analyse,Analyse,Understand
+10,Q044_formal_S3_dont_know_first,1,How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?,Understand,Analyse,Analyse,Understand
+11,Q044_informal_S3_dont_know_first,4,What is an example of a type of problem that might be well-suited for using forward chaining in an AI system?,Remember,Evaluate,Understand,Understand
+12,Q044_informal_S4_partly_first,1,How do the differences in approach between forward and backward chaining affect the way an AI system searches for solutions to problems?,Understand,Analyse,Analyse,Analyse
+13,Q044_formal_S3_dont_know_first,3,What is the main type of rule used in forward chaining?,Remember,Remember,Remember,Remember
+14,Q044_informal_S3_dont_know_first,2,What is the primary goal of forward chaining in an AI system?,Remember,Remember,Understand,Remember
+15,Q044_formal_S1_always_correct,1,How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?,Understand,Analyse,Analyse,Understand
+16,Q044_formal_S3_dont_know_first,2,What is the primary goal of forward chaining in an inference engine?,Remember,Remember,Understand,Remember

@@ -1,0 +1,50 @@
+{
+  "run": "todo6b_tutor_conversation_Q044_no_book_run1",
+  "started": "2026-12-02T19:04:33",
+  "tutor_model": "llama3",
+  "tutor_options": {
+    "temperature": 0.3,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 120
+  },
+  "tutor_version": "365c0bd3c000",
+  "student_model": "qwen3:8b",
+  "student_version": "500a1f067a9f",
+  "student_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 150
+  },
+  "student_rules": "You play a university student in an Artificial Intelligence course who is talking to a tutor.\nAnswer the tutor's LAST question in one or two short sentences, in a casual student style.\nDo not ask a question back. Do not mention that you are following instructions.\nOutput exactly one line: ANSWER: <your answer>",
+  "behaviour": {
+    "correct": "Give a correct answer.",
+    "partly": "Give an answer that is only partly correct: state one correct point but leave out or get wrong the main part of what is asked.",
+    "wrong": "Give a wrong answer that sounds plausible, for example by mixing up two concepts."
+  },
+  "scripts": {
+    "S1_always_correct": [
+      "correct"
+    ],
+    "S2_wrong_first": [
+      "wrong",
+      "correct"
+    ],
+    "S3_dont_know_first": [
+      "dont_know",
+      "dont_know",
+      "correct"
+    ],
+    "S4_partly_first": [
+      "partly",
+      "partly",
+      "correct"
+    ]
+  },
+  "warmup_answer": "I know they are both ways of doing inference with rules in logic, but I'm not sure how they differ.",
+  "max_answers": 10,
+  "wordings": {
+    "formal": "What is the difference between forward chaining and backward chaining?",
+    "informal": "forward vs backward chaining?"
+  }
+}

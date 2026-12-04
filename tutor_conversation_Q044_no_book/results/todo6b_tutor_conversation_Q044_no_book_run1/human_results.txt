@@ -1,0 +1,28 @@
+Human level labels of the tutor's questions - todo6b_tutor_conversation_Q044_no_book_run1
+Two labellers (the authors), independently, blind to intended and classifier levels.
+Identical question texts got identical labels from each labeller: True
+
+All items (n = 16)
+  first labeller : {'Analyse': 10, 'Understand': 5, 'Remember': 1}
+  second labeller: {'Understand': 6, 'Analyse': 4, 'Remember': 5, 'Evaluate': 1}
+  first = second : 6/16
+  first = intended: 1/16   second = intended: 10/16
+  classifier = intended: 6/16   classifier = first: 10/16   classifier = second: 9/16
+  intended Remember   n= 6  first {'Understand': 5, 'Remember': 1}  second {'Remember': 5, 'Understand': 1}  classifier {'Remember': 5, 'Evaluate': 1}
+  intended Understand n=10  first {'Analyse': 10}  second {'Understand': 5, 'Analyse': 4, 'Evaluate': 1}  classifier {'Analyse': 9, 'Understand': 1}
+
+Distinct question texts (n = 10)
+  first labeller : {'Analyse': 4, 'Understand': 5, 'Remember': 1}
+  second labeller: {'Understand': 3, 'Analyse': 1, 'Remember': 5, 'Evaluate': 1}
+  first = second : 3/10
+  first = intended: 1/10   second = intended: 7/10
+  classifier = intended: 6/10   classifier = first: 4/10   classifier = second: 6/10
+  intended Remember   n= 6  first {'Understand': 5, 'Remember': 1}  second {'Remember': 5, 'Understand': 1}  classifier {'Remember': 5, 'Evaluate': 1}
+  intended Understand n= 4  first {'Analyse': 4}  second {'Understand': 2, 'Analyse': 1, 'Evaluate': 1}  classifier {'Analyse': 3, 'Understand': 1}
+
+Weighted Cohen's kappa (linear) first vs second, all items: 0.37
+Weighted Cohen's kappa (linear) first vs second, distinct questions: 0.39
+
+Step downs (intended level lower than for the question before):
+  Q044_formal_S3_dont_know_first turn 1->2: intended Understand->Remember | first Analyse->Understand | second Understand->Remember | classifier Analyse->Remember
+  Q044_informal_S3_dont_know_first turn 1->2: intended Understand->Remember | first Analyse->Understand | second Analyse->Remember | classifier Analyse->Remember
