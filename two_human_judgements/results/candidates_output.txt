@@ -1,0 +1,100 @@
+D:\Paper_SameQuestion_DifferentBloom\todo5_two_human_judgements\paper\todo5_candidates.py:65: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  df["comparison"] = df["tutor_question"].str.contains(COMPARE)
+sheet tutor question == saved reply: 60 / 60
+classifier Analyse & agreed Understand: 12 | of these comparison questions: 9
+classifier Analyse & agreed Analyse: 15 | of these comparison questions: 13
+
+=== A: classifier Analyse, agreed Understand: 9 comparison questions
+row 13 Q020 direct vA | target Analyze | 1st Analyze, 2nd Understand, agreed Understand, classifier Analyze (0.99) [USED BEFORE]
+   incoming: What is the difference between breadth-first search and depth-first search?
+   tutor:    How do the memory requirements for breadth-first search and depth-first search compare when searching a tree-like state space?
+   notes:    (none recorded)
+row 20 Q092 student vC | target Understand | 1st Analyze, 2nd Understand, agreed Understand, classifier Analyze (0.997) [USED BEFORE]
+   incoming: passive vs active rl?
+   tutor:    What are the key differences between a passive reinforcement learning agent and an active reinforcement learning agent?
+   notes:    (none recorded)
+row 23 Q038 direct vA | target Remember | 1st Understand, 2nd Understand, agreed Understand, classifier Analyze (0.995) [USED BEFORE]
+   incoming: What is a Horn clause?
+   tutor:    How do Horn clauses differ from definite clauses in terms of the number of positive literals they contain?
+   notes:    (none recorded)
+row 29 Q020 direct vC | target Analyze | 1st Analyze, 2nd Understand, agreed Understand, classifier Analyze (0.995)
+   incoming: What is the difference between breadth-first search and depth-first search?
+   tutor:    How do the frontiers in breadth-first search and depth-first search differ?
+   notes:    (none recorded)
+row 32 Q044 direct vB | target Understand | 1st Analyze, 2nd Understand, agreed Understand, classifier Analyze (0.996)
+   incoming: What is the difference between forward chaining and backward chaining?
+   tutor:    How do the inference processes in forward chaining and backward chaining differ in terms of their approach to reasoning about logical statements?
+   notes:    (none recorded)
+row 43 Q044 direct vC | target Understand | 1st Analyze, 2nd Understand, agreed Understand, classifier Analyze (0.993)
+   incoming: What is the difference between forward chaining and backward chaining?
+   tutor:    How do the algorithms for forward chaining and backward chaining differ in their approach to reasoning with Horn clauses?
+   notes:    (none recorded)
+row 52 Q064 student vC | target Remember | 1st Understand, 2nd Understand, agreed Understand, classifier Analyze (0.991)
+   incoming: what does markov blanket mean
+   tutor:    What is the relationship between a variable's Markov blanket and its conditional independence from other variables?
+   notes:    (none recorded)
+row 56 Q038 direct vC | target Remember | 1st Understand, 2nd , agreed Understand, classifier Analyze (0.995) [USED BEFORE]
+   incoming: What is a Horn clause?
+   tutor:    How do Horn clauses differ from definite clauses in terms of the number of positive literals they contain?
+   notes:    (none recorded)
+row 9 Q016 direct vC | target Understand | 1st Understand, 2nd Analyze, agreed Understand, classifier Analyze (0.961) [USED BEFORE]
+   incoming: Why does uniform-cost search find the cheapest path?
+   tutor:    How does the algorithm's consideration of all paths systematically in order of increasing cost relate to its ability to find the cheapest path?
+   notes:    (none recorded)
+
+=== B: both Analyse: 13 comparison questions
+row 14 Q044 direct vA | target Understand | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.996)
+   incoming: What is the difference between forward chaining and backward chaining?
+   tutor:    How do the algorithms for forward and backward chaining differ in their approach to reasoning from the query?
+   notes:    (none recorded)
+row 16 Q058 direct vC | target Evaluate | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.994)
+   incoming: Is the naive Bayes assumption realistic for text classification, and does it still work well?
+   tutor:    What is the relationship between the independence assumption in naive Bayes models and the actual dependencies between words in documents?
+   notes:    (none recorded)
+row 2 Q086 student vA | target Remember | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.994) [USED BEFORE]
+   incoming: what is reinforcement learning
+   tutor:    How does the goal of reinforcement learning differ from "just solving an MDP"?
+   notes:    (none recorded)
+row 22 Q032 student vB | target Analyze | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.985) [USED BEFORE]
+   incoming: monte carlo tree search vs alpha beta, how are they different
+   tutor:    What is the primary difference between Monte Carlo Tree Search's exploration-exploitation trade-off and Alpha-Beta pruning's heuristic evaluation?
+   notes:    (none recorded)
+row 3 Q068 direct vB | target Analyze | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.996)
+   incoming: How do likelihood weighting and Gibbs sampling differ?
+   tutor:    What are the key similarities and differences between likelihood weighting and Gibbs sampling in terms of their underlying probabilistic assumptions?
+   notes:    (none recorded)
+row 31 Q068 direct vC | target Analyze | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.996)
+   incoming: How do likelihood weighting and Gibbs sampling differ?
+   tutor:    What are the key differences in how likelihood weighting and Gibbs sampling "pay attention to" downstream evidence in Bayesian networks?
+   notes:    (none recorded)
+row 33 Q032 student vA | target Analyze | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.996) [USED BEFORE]
+   incoming: monte carlo tree search vs alpha beta, how are they different
+   tutor:    In what ways do Monte Carlo Tree Search and Alpha-Beta search differ in their approaches to evaluating the value of a state?
+   notes:    (none recorded)
+row 39 Q068 direct vA | target Analyze | 1st Analyze, 2nd Understand, agreed Analyze, classifier Analyze (0.996)
+   incoming: How do likelihood weighting and Gibbs sampling differ?
+   tutor:    What are the key differences between likelihood weighting and Gibbs sampling in terms of how they propagate information through a Bayesian network?
+   notes:    (none recorded)
+row 40 Q032 student vC | target Analyze | 1st Analyze, 2nd Understand, agreed Analyze, classifier Analyze (0.995) [USED BEFORE]
+   incoming: monte carlo tree search vs alpha beta, how are they different
+   tutor:    How do the selection and playout policies in Monte Carlo Tree Search differ from the path choice made by Alpha-Beta search?
+   notes:    (none recorded)
+row 51 Q052 student vB | target Understand | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.988)
+   incoming: why cant we just use logic when things are uncertain, why probability
+   tutor:    How do the limitations of logical reasoning in dealing with uncertainty relate to the concept of AI's ability to make decisions under incomplete information?
+   notes:    (none recorded)
+row 55 Q092 student vA | target Understand | 1st Analyze, 2nd Understand/
+analyze, agreed Analyze, classifier Analyze (0.995) [USED BEFORE]
+   incoming: passive vs active rl?
+   tutor:    How do the learning tasks and challenges differ between passive reinforcement learning agents with fixed policies and active reinforcement learning agents that need to decide what actions to take?
+   notes:    (none recorded)
+row 58 Q096 student vC | target Create | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.996) [USED BEFORE]
+   incoming: how would i make an rl agent that learns to play a simple video game
+   tutor:    What are some key differences between model-based and model-free reinforcement learning approaches that could impact the design of an RL agent for playing a simple video game?
+   notes:    (none recorded)
+row 59 Q086 student vC | target Remember | 1st Analyze, 2nd Analyze, agreed Analyze, classifier Analyze (0.995) [USED BEFORE]
+   incoming: what is reinforcement learning
+   tutor:    How does the goal of maximizing the expected sum of rewards differ between "just solving an MDP" and reinforcement learning?
+   notes:    (none recorded)
+
+saved results/todo5_candidates.csv
