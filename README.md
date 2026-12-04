@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="assets/readme-banner.png" width="100%" alt="AI education research banner">
+</div>
 # Same Question, Different Bloom Level?
 
 Code and data for the paper. We asked a fine-tuned BERT classifier for the Bloom level of course questions written
