@@ -1,0 +1,64 @@
+{
+  "study": "Study 2 (6 Bloom levels)",
+  "base_model": "bert-base-uncased",
+  "labels": {
+    "0": "BT1: Remember",
+    "1": "BT2: Understand",
+    "2": "BT3: Apply",
+    "3": "BT4: Analyze",
+    "4": "BT5: Evaluate",
+    "5": "BT6: Create"
+  },
+  "created": "2026-10-02T11:37:30",
+  "source": "retrained with scripts/train_bloom_bert_study2.py",
+  "dataset": "blooms_dataset1_Updated_210426.csv",
+  "hyperparameters": {
+    "learning_rate": 3e-05,
+    "epochs": 4,
+    "batch_size": 16,
+    "max_length": 128,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "padding": "dynamic per batch",
+    "device": "cpu"
+  },
+  "split": {
+    "train": 7427,
+    "val": 928,
+    "test": 929
+  },
+  "best_checkpoint": "D:\\thesis\\models\\_study2_training\\checkpoint-930",
+  "eval_history": [
+    {
+      "epoch": 1.0,
+      "eval_loss": 0.21948321163654327,
+      "eval_accuracy": 0.9353448275862069,
+      "eval_f1": 0.9355268062361843
+    },
+    {
+      "epoch": 2.0,
+      "eval_loss": 0.18157094717025757,
+      "eval_accuracy": 0.9525862068965517,
+      "eval_f1": 0.9526317721043888
+    },
+    {
+      "epoch": 3.0,
+      "eval_loss": 0.2029494196176529,
+      "eval_accuracy": 0.9568965517241379,
+      "eval_f1": 0.9569484856474191
+    },
+    {
+      "epoch": 4.0,
+      "eval_loss": 0.19039803743362427,
+      "eval_accuracy": 0.959051724137931,
+      "eval_f1": 0.95906809152385
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.9473,
+    "weighted_f1": 0.9471,
+    "macro_f1": 0.9511
+  },
+  "classification_report": "                 precision    recall  f1-score   support\n\n  BT1: Remember     0.9838    0.8878    0.9333       205\nBT2: Understand     0.9094    0.9723    0.9398       289\n     BT3: Apply     0.9492    0.9412    0.9451       119\n   BT4: Analyze     0.9800    0.9159    0.9469       107\n  BT5: Evaluate     0.9664    1.0000    0.9829       115\n    BT6: Create     0.9388    0.9787    0.9583        94\n\n       accuracy                         0.9473       929\n      macro avg     0.9546    0.9493    0.9511       929\n   weighted avg     0.9491    0.9473    0.9471       929\n"
+}
