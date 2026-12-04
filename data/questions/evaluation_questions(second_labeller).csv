@@ -1,0 +1,53 @@
+"1. level: ""What must a learner do to answer the textbook   question? Pick one Bloom level.""  2. same_task: ""Would the same answer satisfy both the textbook and the informal wording? Yes / Partly / No. Add a note for Partly or No.""",,,,,
+Item,textbook_question,informal_question,level ,same_task,note
+1,"Is A* always the best search algorithm, or are there problems where it is a bad choice?",is a* always the best? are there cases where you shouldnt use it,Evaluate,Yes,
+2,How could I use propositional inference to make a plan for an agent?,can logic be used to make a plan for the agent? how,Understand,Yes,
+3,"How good are game-search algorithms really, and what are their main limitations?",are game search algorithms actually that good? whats wrong with them,Evaluate,Yes,
+4,How could I build a naive Bayes spam filter for my e-mail?,how would i build a spam filter with naive bayes,Create,Yes,
+5,How would I write a PEAS description for a self-driving taxi?,"we have to describe a self driving taxi with the performance/environment/actuators/sensors thing, how do i do that",Understand,Yes,
+6,How does Monte Carlo tree search differ from alpha-beta search?,"monte carlo tree search vs alpha beta, how are they different",Analyse,Yes,
+7,How do likelihood weighting and Gibbs sampling differ?,"likelihood weighting vs gibbs sampling, whats different",Analyse,Yes,
+8,Is it a good idea to give an AI system a fixed objective to maximise? What could go wrong?,if we just tell an AI to maximise one objective what could go wrong with that,Evaluate,Partly,"The textbook version asks two things: a verdict (""Is it a good idea?"") and the failure modes (""What could go wrong?""). The informal version asks only for the failure modes, so a single answer would fully satisfy it but would miss the verdict the textbook version requires."
+9,What is a heuristic function?,what is a heuristic in search exactly,Understand,Yes,
+10,Can you explain what it means for an agent to be rational?,"i dont really get what 'rational' means for an agent, can u explain",Understand,Yes,
+11,How would I design a strategy for choosing between several slot machines to win the most money?,if there are a few slot machines how do i decide which one to play to win the most,Understand,Yes,
+12,How does resolution prove that a sentence follows from a knowledge base?,how does resolution actually prove something,Understand,Yes,
+13,How do I use rejection sampling to estimate a probability in a Bayesian network?,how does rejection sampling work in a bayes net,Understand,Partly,"The textbook version asks how to use rejection sampling to estimate a probability, so a full answer must end with the estimate (the fraction of kept samples matching the query). The informal version asks only how it works, so an answer explaining the mechanism could stop before that final estimation step."
+14,How does the minimax algorithm choose a move?,how does minimax decide what move to play,Understand,Yes,
+15,What is a conditional probability table?,what is a cpt in bayesian networks,Remember,Yes,
+16,What is the Turing test?,what was that turing test thing again,Remember,Yes,
+17,"Is the naive Bayes assumption realistic for text classification, and does it still work well?","naive bayes assumes words are independent which is obviously wrong, so why does it still work for text",Analyse,Yes,"The textbook version asks two things: whether the assumption is realistic and whether the classifier still works well. The informal version already states that the assumption is wrong and takes for granted that it works, so it only asks for the reason. A single answer explaining why it still works (classification needs only the correct class ranking, not accurate probabilities) would satisfy the informal wording, but the textbook wording also needs a verdict on realism and on how well it performs."
+18,What is reinforcement learning?,what is reinforcement learning,Remember,Yes,
+19,How is value iteration different from policy iteration?,value iteration vs policy iteration?,Analyse,Yes,
+20,How could I invent an admissible heuristic for a new puzzle by relaxing the rules?,how do i come up with a heuristic for a new puzzle that never overestimates? someone said remove some rules,Understand,Yes,
+21,Why do we need probability theory instead of only logic to deal with uncertainty?,"why cant we just use logic when things are uncertain, why probability",Analyse,Yes,
+22,What is a Horn clause?,what is a horn clause,Remember,Yes,
+23,How would I design a reinforcement learning agent that learns to play a simple video game?,how would i make an rl agent that learns to play a simple video game,Create,Yes,
+24,"How would I design a learning agent for a game like chess, and which parts would it need?","i want to make a chess agent that gets better by itself, what parts does it need",Create,Yes,
+25,What is a discount factor?,what is gamma in mdps,Remember,Yes,
+26,"Given a small two-ply game tree, how do I compute the minimax value of the root?","i have a small game tree with two levels, how do i get the value at the top",Apply,Yes,
+27,Why is a causal network more useful than an ordinary Bayesian network for predicting the effect of an action?,why do we need causal networks if we already have bayes nets,Analyse,Partly,"The textbook version asks specifically about predicting the effect of an action (interventions), while the informal version asks generally why causal networks are needed, so an answer on interventions would fully satisfy the textbook wording but might leave out other reasons for the informal one.
+The shared content is the same: an ordinary Bayes net encodes conditional dependence and answers observational queries like P(Y | X), while a causal network encodes cause and effect, so it can answer interventional queries like P(Y | do(X)) and counterfactuals. The Bloom's label stays Analyse for both."
+28,Why does uniform-cost search find the cheapest path?,why does the search that always expands the cheapest path so far end up with the cheapest solution,Analyse,Yes,
+29,What is the difference between breadth-first search and depth-first search?,"whats the actual difference between bfs and dfs, they both just visit nodes??",Analyse,Yes,
+30,What does the Markov blanket of a node mean?,what does markov blanket mean,Remember,Yes,
+31,What is the trade-off between exploration and exploitation?,"explore vs exploit, whats the tradeoff",Understand,Yes,
+32,When would you choose WalkSAT instead of DPLL to check satisfiability?,when should i use the random local search sat solver instead of the backtracking one,Understand,Yes,
+33,How would I build a Bayesian network to diagnose why my car does not start?,how would i build a bayes net for figuring out why my car wont start,Create,Yes,
+34,"Is the Gittins index a good way to solve bandit problems, and what are its limits?",is the gittins index thing actually a good way to solve bandits,Evaluate,Partly,"The textbook version asks for a verdict plus the limits of the Gittins index, while the informal version asks only whether it is a good way, so an answer giving just the verdict could miss the explicit ""limits"" part.
+
+The shared content is the same: the Gittins index is provably optimal for discounted bandits with independent arms, but it is costly to compute and breaks down with dependent arms, finite horizons, or unknown reward models, so UCB or Thompson sampling are often used instead. The Bloom's label stays Evaluate for both."
+35,How do goal-based agents differ from utility-based agents?,agent that has a goal vs agent that has a utility... whats the difference really,Analyse,Yes,
+36,How do I update a Q-value after one observed transition with the TD Q-learning rule?,how do i update a q value after one step,Understand,Yes,
+37,"Is reward shaping a safe idea, or can it push the agent into the wrong behaviour?",can giving extra rewards to help the agent learn backfire,Understand,Yes,
+38,How do I compute the Manhattan distance heuristic for an 8-puzzle state?,how do i calculate the sum of distances of the tiles for the 8 puzzle,Apply,Yes,
+39,What is a policy in a Markov decision process?,what is a policy in an mdp,Remember,Yes,
+40,How would I design an evaluation function for a board game like checkers?,how do i make a function that scores a checkers position,Create,Yes,
+41,What is a zero-sum game?,what does zero sum mean for games,Remember,Yes,
+42,What is the difference between passive and active reinforcement learning?,passive vs active rl?,Understand,Yes,
+43,How do I compute a conditional probability from a full joint distribution?,how do i get P(a|b) from the big joint probability table,Understand,Yes,
+44,What is the difference between forward chaining and backward chaining?,forward vs backward chaining?,Understand,Yes,
+45,How do I compute the utility of a sequence of rewards when future rewards are discounted?,how do i add up rewards over time when later ones count less,Understand,Yes,
+46,What is Bayes' rule?,what is bayes rule,Remember,Yes,
+47,"Why does a naive Bayes model make the calculation easier, and what assumption is behind it?","why is naive bayes so much easier to compute, whats the trick",Understand,Yes,
+48,How do I convert a logical sentence into conjunctive normal form?,"how do i get a sentence into cnf, the and of ors form",Understand,Yes,
