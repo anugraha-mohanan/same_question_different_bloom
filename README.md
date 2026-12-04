@@ -1,7 +1,9 @@
 <div align="center">
 
 <img src="assets/readme-banner.png" width="100%" alt="AI education research banner">
+
 </div>
+
 # Same Question, Different Bloom Level?
 
 Code and data for the paper. We asked a fine-tuned BERT classifier for the Bloom level of course questions written
@@ -13,10 +15,20 @@ gets a different level. Rewriting the informal question with a language model (l
 1. **Rewriting.** The classifier gives the informal question the same Bloom level as the formal wording of the same
    question for **56 %** of the 48 test questions (27/48), and for **77 %** after rewriting (37/48). This measures
    agreement between wordings, not correctness: the reference is the classifier's own label for the formal wording.
+
+<div align="center">
+<img src="results/figures/rewritting_agreement.png" width="75%" alt="Agreement between formal and informal question wording before and after rewritting">
+</div>
+
+
 2. **Tutor questions.** When the tutor is told the target Bloom level, its first guiding question is at that level
    (judged by the classifier) for **0.49** of the test questions, compared with **0.31** without the level. These
    results come from saved tutor replies. The tutor that produced them used a copyrighted textbook, which is not
    included, so the replies cannot be generated again.
+
+<div align="center">
+<img src="results/figures/tutor_alignment.png" width="75%" alt="Tutor first-question alignment with the target Bloom level across three experimental conditions">
+</div>
 
 ## Quick start (Windows)
 

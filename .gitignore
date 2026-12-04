@@ -5,3 +5,4 @@ results/_*
 
 # the 438 MB model weights exceed GitHub's 100 MB limit: download them from the Release page (see README)
 models/bloom_bert_study2/model.safetensors
+create_figures/
