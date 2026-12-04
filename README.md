@@ -17,7 +17,7 @@ gets a different level. Rewriting the informal question with a language model (l
    agreement between wordings, not correctness: the reference is the classifier's own label for the formal wording.
 
 <div align="center">
-<img src="results/figures/rewritting_agreement.png" width="75%" alt="Agreement between formal and informal question wording before and after rewritting">
+<img src="results/figures/rewriting_agreement.png" width="75%" alt="Agreement between formal and informal question wording before and after rewritting">
 </div>
 
 
