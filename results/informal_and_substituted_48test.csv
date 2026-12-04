@@ -1,0 +1,49 @@
+﻿ID,Informal question,Informal after substitutions (abbreviations/chat words expanded),Changed by substitution,Substitution rules applied
+Q002,what was that turing test thing again,what was that turing test thing again,No,
+Q004,"i dont really get what 'rational' means for an agent, can u explain","i do not really get what 'rational' means for an agent, can u explain",Yes,dont
+Q006,"we have to describe a self driving taxi with the performance/environment/actuators/sensors thing, how do i do that","we have to describe a self driving taxi with the performance/environment/actuators/sensors thing, how do i do that",No,
+Q008,agent that has a goal vs agent that has a utility... whats the difference really,agent that has a goal versus agent that has a utility... what is the difference really,Yes,"whats,  vs"
+Q010,if we just tell an AI to maximise one objective what could go wrong with that,if we just tell an artificial intelligence to maximise one objective what could go wrong with that,Yes,ai
+Q012,"i want to make a chess agent that gets better by itself, what parts does it need","i want to make a chess agent that gets better by itself, what parts does it need",No,
+Q014,what is a heuristic in search exactly,what is a heuristic in search exactly,No,
+Q016,why does the search that always expands the cheapest path so far end up with the cheapest solution,why does the search that always expands the cheapest path so far end up with the cheapest solution,No,
+Q018,how do i calculate the sum of distances of the tiles for the 8 puzzle,how do i calculate the sum of distances of the tiles for the 8 puzzle,No,
+Q020,"whats the actual difference between bfs and dfs, they both just visit nodes??","what is the actual difference between breadth-first search and dfs, they both just visit nodes??",Yes,"whats,  bfs"
+Q022,is a* always the best? are there cases where you shouldnt use it,is a* always the best? are there cases where you shouldnt use it,No,
+Q024,how do i come up with a heuristic for a new puzzle that never overestimates? someone said remove some rules,how do i come up with a heuristic for a new puzzle that never overestimates? someone said remove some rules,No,
+Q026,what does zero sum mean for games,what does zero sum mean for games,No,
+Q028,how does minimax decide what move to play,how does minimax decide what move to play,No,
+Q030,"i have a small game tree with two levels, how do i get the value at the top","i have a small game tree with two levels, how do i get the value at the top",No,
+Q032,"monte carlo tree search vs alpha beta, how are they different","monte carlo tree search versus alpha beta, how are they different",Yes,vs
+Q034,are game search algorithms actually that good? whats wrong with them,are game search algorithms actually that good? what is wrong with them,Yes,whats
+Q036,how do i make a function that scores a checkers position,how do i make a function that scores a checkers position,No,
+Q038,what is a horn clause,what is a horn clause,No,
+Q040,how does resolution actually prove something,how does resolution actually prove something,No,
+Q042,"how do i get a sentence into cnf, the and of ors form","how do i get a sentence into cnf, the and of ors form",No,
+Q044,forward vs backward chaining?,forward versus backward chaining?,Yes,vs
+Q046,when should i use the random local search sat solver instead of the backtracking one,when should i use the random local search sat solver instead of the backtracking one,No,
+Q048,can logic be used to make a plan for the agent? how,can logic be used to make a plan for the agent? how,No,
+Q050,what is bayes rule,what is bayes rule,No,
+Q052,"why cant we just use logic when things are uncertain, why probability","why cannot we just use logic when things are uncertain, why probability",Yes,cant
+Q054,how do i get P(a|b) from the big joint probability table,how do i get P(a|b) from the big joint probability table,No,
+Q056,"why is naive bayes so much easier to compute, whats the trick","why is naive bayes so much easier to compute, what is the trick",Yes,whats
+Q058,"naive bayes assumes words are independent which is obviously wrong, so why does it still work for text","naive bayes assumes words are independent which is obviously wrong, so why does it still work for text",No,
+Q060,how would i build a spam filter with naive bayes,how would i build a spam filter with naive bayes,No,
+Q062,what is a cpt in bayesian networks,what is a cpt in bayesian networks,No,
+Q064,what does markov blanket mean,what does markov blanket mean,No,
+Q066,how does rejection sampling work in a bayes net,how does rejection sampling work in a Bayesian network,Yes,bayes net
+Q068,"likelihood weighting vs gibbs sampling, whats different","likelihood weighting versus gibbs sampling, what is different",Yes,"whats,  vs"
+Q070,why do we need causal networks if we already have bayes nets,why do we need causal networks if we already have Bayesian networks,Yes,bayes nets
+Q072,how would i build a bayes net for figuring out why my car wont start,how would i build a Bayesian network for figuring out why my car wont start,Yes,bayes net
+Q074,what is gamma in mdps,what is gamma in mdps,No,
+Q076,what is a policy in an mdp,what is a policy in an Markov decision process,Yes,mdp
+Q078,how do i add up rewards over time when later ones count less,how do i add up rewards over time when later ones count less,No,
+Q080,value iteration vs policy iteration?,value iteration versus policy iteration?,Yes,vs
+Q082,is the gittins index thing actually a good way to solve bandits,is the gittins index thing actually a good way to solve bandits,No,
+Q084,if there are a few slot machines how do i decide which one to play to win the most,if there are a few slot machines how do i decide which one to play to win the most,No,
+Q086,what is reinforcement learning,what is reinforcement learning,No,
+Q088,"explore vs exploit, whats the tradeoff","explore versus exploit, what is the tradeoff",Yes,"whats,  vs"
+Q090,how do i update a q value after one step,how do i update a q value after one step,No,
+Q092,passive vs active rl?,passive versus active rl?,Yes,vs
+Q094,can giving extra rewards to help the agent learn backfire,can giving extra rewards to help the agent learn backfire,No,
+Q096,how would i make an rl agent that learns to play a simple video game,how would i make an rl agent that learns to play a simple video game,No,

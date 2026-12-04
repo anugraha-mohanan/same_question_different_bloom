@@ -1,0 +1,15 @@
+=== all 48 test questions (n = 48)
+reference                     before   after  gains  losses   paired difference [95% CI]
+Writer's target level         22/48   31/48     12       3   +0.188 [0.042, 0.333]  clear
+Second annotator's label      20/48   27/48     10       3   +0.146 [0.000, 0.292]
+Classifier, formal wording    27/48   37/48     13       3   +0.208 [0.062, 0.354]  clear
+
+=== 43 rewrites that kept the meaning (n = 43)
+reference                     before   after  gains  losses   paired difference [95% CI]
+Writer's target level         19/43   28/43     11       2   +0.209 [0.070, 0.349]  clear
+Second annotator's label      18/43   25/43     10       3   +0.163 [0.000, 0.326]
+Classifier, formal wording    24/43   34/43     12       2   +0.233 [0.070, 0.395]  clear
+
+agreement between references (48): writer vs second annotator 27, writer vs classifier 37, second annotator vs classifier 28
+second annotator as reference: gains ['Q002', 'Q008', 'Q020', 'Q032', 'Q034', 'Q036', 'Q060', 'Q082', 'Q092', 'Q096']; losses ['Q004', 'Q028', 'Q046']
+'clear' = the 95% CI excludes 0

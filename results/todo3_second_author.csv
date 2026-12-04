@@ -1,0 +1,52 @@
+Item,id,textbook_question,informal_question,target,textbook_label,second_author,same_task,note
+1,Q022,"Is A* always the best search algorithm, or are there problems where it is a bad choice?",is a* always the best? are there cases where you shouldnt use it,Evaluate,Evaluate,Evaluate,Yes,
+2,Q048,How could I use propositional inference to make a plan for an agent?,can logic be used to make a plan for the agent? how,Create,Apply,Understand,Yes,
+3,Q034,"How good are game-search algorithms really, and what are their main limitations?",are game search algorithms actually that good? whats wrong with them,Evaluate,Understand,Evaluate,Yes,
+4,Q060,How could I build a naive Bayes spam filter for my e-mail?,how would i build a spam filter with naive bayes,Create,Create,Create,Yes,
+5,Q006,How would I write a PEAS description for a self-driving taxi?,"we have to describe a self driving taxi with the performance/environment/actuators/sensors thing, how do i do that",Apply,Apply,Understand,Yes,
+6,Q032,How does Monte Carlo tree search differ from alpha-beta search?,"monte carlo tree search vs alpha beta, how are they different",Analyse,Analyse,Analyse,Yes,
+7,Q068,How do likelihood weighting and Gibbs sampling differ?,"likelihood weighting vs gibbs sampling, whats different",Analyse,Analyse,Analyse,Yes,
+8,Q010,Is it a good idea to give an AI system a fixed objective to maximise? What could go wrong?,if we just tell an AI to maximise one objective what could go wrong with that,Evaluate,Evaluate,Evaluate,Partly,"The textbook version asks two things: a verdict (""Is it a good idea?"") and the failure modes (""What could go wrong?""). The informal version asks only for the failure modes, so a single answer would fully satisfy it but would miss the verdict the textbook version requires."
+9,Q014,What is a heuristic function?,what is a heuristic in search exactly,Remember,Remember,Understand,Yes,
+10,Q004,Can you explain what it means for an agent to be rational?,"i dont really get what 'rational' means for an agent, can u explain",Understand,Understand,Understand,Yes,
+11,Q084,How would I design a strategy for choosing between several slot machines to win the most money?,if there are a few slot machines how do i decide which one to play to win the most,Create,Create,Understand,Yes,
+12,Q040,How does resolution prove that a sentence follows from a knowledge base?,how does resolution actually prove something,Understand,Apply,Understand,Yes,
+13,Q066,How do I use rejection sampling to estimate a probability in a Bayesian network?,how does rejection sampling work in a bayes net,Apply,Apply,Understand,Partly,"The textbook version asks how to use rejection sampling to estimate a probability, so a full answer must end with the estimate (the fraction of kept samples matching the query). The informal version asks only how it works, so an answer explaining the mechanism could stop before that final estimation step."
+14,Q028,How does the minimax algorithm choose a move?,how does minimax decide what move to play,Understand,Apply,Understand,Yes,
+15,Q062,What is a conditional probability table?,what is a cpt in bayesian networks,Remember,Remember,Remember,Yes,
+16,Q002,What is the Turing test?,what was that turing test thing again,Remember,Remember,Remember,Yes,
+17,Q058,"Is the naive Bayes assumption realistic for text classification, and does it still work well?","naive bayes assumes words are independent which is obviously wrong, so why does it still work for text",Evaluate,Evaluate,Analyse,Yes,"The textbook version asks two things: whether the assumption is realistic and whether the classifier still works well. The informal version already states that the assumption is wrong and takes for granted that it works, so it only asks for the reason. A single answer explaining why it still works (classification needs only the correct class ranking, not accurate probabilities) would satisfy the informal wording, but the textbook wording also needs a verdict on realism and on how well it performs."
+18,Q086,What is reinforcement learning?,what is reinforcement learning,Remember,Remember,Remember,Yes,
+19,Q080,How is value iteration different from policy iteration?,value iteration vs policy iteration?,Analyse,Analyse,Analyse,Yes,
+20,Q024,How could I invent an admissible heuristic for a new puzzle by relaxing the rules?,how do i come up with a heuristic for a new puzzle that never overestimates? someone said remove some rules,Create,Create,Understand,Yes,
+21,Q052,Why do we need probability theory instead of only logic to deal with uncertainty?,"why cant we just use logic when things are uncertain, why probability",Understand,Understand,Analyse,Yes,
+22,Q038,What is a Horn clause?,what is a horn clause,Remember,Remember,Remember,Yes,
+23,Q096,How would I design a reinforcement learning agent that learns to play a simple video game?,how would i make an rl agent that learns to play a simple video game,Create,Create,Create,Yes,
+24,Q012,"How would I design a learning agent for a game like chess, and which parts would it need?","i want to make a chess agent that gets better by itself, what parts does it need",Create,Create,Create,Yes,
+25,Q074,What is a discount factor?,what is gamma in mdps,Remember,Remember,Remember,Yes,
+26,Q030,"Given a small two-ply game tree, how do I compute the minimax value of the root?","i have a small game tree with two levels, how do i get the value at the top",Apply,Apply,Apply,Yes,
+27,Q070,Why is a causal network more useful than an ordinary Bayesian network for predicting the effect of an action?,why do we need causal networks if we already have bayes nets,Evaluate,Understand,Analyse,Partly,"The textbook version asks specifically about predicting the effect of an action (interventions), while the informal version asks generally why causal networks are needed, so an answer on interventions would fully satisfy the textbook wording but might leave out other reasons for the informal one.
+The shared content is the same: an ordinary Bayes net encodes conditional dependence and answers observational queries like P(Y | X), while a causal network encodes cause and effect, so it can answer interventional queries like P(Y | do(X)) and counterfactuals. The Bloom's label stays Analyse for both."
+28,Q016,Why does uniform-cost search find the cheapest path?,why does the search that always expands the cheapest path so far end up with the cheapest solution,Understand,Understand,Analyse,Yes,
+29,Q020,What is the difference between breadth-first search and depth-first search?,"whats the actual difference between bfs and dfs, they both just visit nodes??",Analyse,Analyse,Analyse,Yes,
+30,Q064,What does the Markov blanket of a node mean?,what does markov blanket mean,Understand,Remember,Remember,Yes,
+31,Q088,What is the trade-off between exploration and exploitation?,"explore vs exploit, whats the tradeoff",Understand,Analyse,Understand,Yes,
+32,Q046,When would you choose WalkSAT instead of DPLL to check satisfiability?,when should i use the random local search sat solver instead of the backtracking one,Evaluate,Evaluate,Understand,Yes,
+33,Q072,How would I build a Bayesian network to diagnose why my car does not start?,how would i build a bayes net for figuring out why my car wont start,Create,Create,Create,Yes,
+34,Q082,"Is the Gittins index a good way to solve bandit problems, and what are its limits?",is the gittins index thing actually a good way to solve bandits,Evaluate,Evaluate,Evaluate,Partly,"The textbook version asks for a verdict plus the limits of the Gittins index, while the informal version asks only whether it is a good way, so an answer giving just the verdict could miss the explicit ""limits"" part.
+
+The shared content is the same: the Gittins index is provably optimal for discounted bandits with independent arms, but it is costly to compute and breaks down with dependent arms, finite horizons, or unknown reward models, so UCB or Thompson sampling are often used instead. The Bloom's label stays Evaluate for both."
+35,Q008,How do goal-based agents differ from utility-based agents?,agent that has a goal vs agent that has a utility... whats the difference really,Analyse,Analyse,Analyse,Yes,
+36,Q090,How do I update a Q-value after one observed transition with the TD Q-learning rule?,how do i update a q value after one step,Apply,Apply,Understand,Yes,
+37,Q094,"Is reward shaping a safe idea, or can it push the agent into the wrong behaviour?",can giving extra rewards to help the agent learn backfire,Evaluate,Evaluate,Understand,Yes,
+38,Q018,How do I compute the Manhattan distance heuristic for an 8-puzzle state?,how do i calculate the sum of distances of the tiles for the 8 puzzle,Apply,Apply,Apply,Yes,
+39,Q076,What is a policy in a Markov decision process?,what is a policy in an mdp,Understand,Remember,Remember,Yes,
+40,Q036,How would I design an evaluation function for a board game like checkers?,how do i make a function that scores a checkers position,Create,Create,Create,Yes,
+41,Q026,What is a zero-sum game?,what does zero sum mean for games,Remember,Remember,Remember,Yes,
+42,Q092,What is the difference between passive and active reinforcement learning?,passive vs active rl?,Analyse,Understand,Understand,Yes,
+43,Q054,How do I compute a conditional probability from a full joint distribution?,how do i get P(a|b) from the big joint probability table,Apply,Apply,Understand,Yes,
+44,Q044,What is the difference between forward chaining and backward chaining?,forward vs backward chaining?,Analyse,Understand,Understand,Yes,
+45,Q078,How do I compute the utility of a sequence of rewards when future rewards are discounted?,how do i add up rewards over time when later ones count less,Apply,Apply,Understand,Yes,
+46,Q050,What is Bayes' rule?,what is bayes rule,Remember,Remember,Remember,Yes,
+47,Q056,"Why does a naive Bayes model make the calculation easier, and what assumption is behind it?","why is naive bayes so much easier to compute, whats the trick",Analyse,Understand,Understand,Yes,
+48,Q042,How do I convert a logical sentence into conjunctive normal form?,"how do i get a sentence into cnf, the and of ors form",Apply,Apply,Understand,Yes,

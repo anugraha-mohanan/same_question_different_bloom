@@ -1,0 +1,49 @@
+id,planned_level,question
+Q002,Remember,What is the Turing test?
+Q004,Understand,Can you explain what it means for an agent to be rational?
+Q006,Apply,How would I write a PEAS description for a self-driving taxi?
+Q008,Analyze,How do goal-based agents differ from utility-based agents?
+Q010,Evaluate,Is it a good idea to give an AI system a fixed objective to maximise? What could go wrong?
+Q012,Create,"How would I design a learning agent for a game like chess, and which parts would it need?"
+Q014,Remember,What is a heuristic function?
+Q016,Understand,Why does uniform-cost search find the cheapest path?
+Q018,Apply,How do I compute the Manhattan distance heuristic for an 8-puzzle state?
+Q020,Analyze,What is the difference between breadth-first search and depth-first search?
+Q022,Evaluate,"Is A* always the best search algorithm, or are there problems where it is a bad choice?"
+Q024,Create,How could I invent an admissible heuristic for a new puzzle by relaxing the rules?
+Q026,Remember,What is a zero-sum game?
+Q028,Understand,How does the minimax algorithm choose a move?
+Q030,Apply,"Given a small two-ply game tree, how do I compute the minimax value of the root?"
+Q032,Analyze,How does Monte Carlo tree search differ from alpha-beta search?
+Q034,Evaluate,"How good are game-search algorithms really, and what are their main limitations?"
+Q036,Create,How would I design an evaluation function for a board game like checkers?
+Q038,Remember,What is a Horn clause?
+Q040,Understand,How does resolution prove that a sentence follows from a knowledge base?
+Q042,Apply,How do I convert a logical sentence into conjunctive normal form?
+Q044,Analyze,What is the difference between forward chaining and backward chaining?
+Q046,Evaluate,When would you choose WalkSAT instead of DPLL to check satisfiability?
+Q048,Create,How could I use propositional inference to make a plan for an agent?
+Q050,Remember,What is Bayes' rule?
+Q052,Understand,Why do we need probability theory instead of only logic to deal with uncertainty?
+Q054,Apply,How do I compute a conditional probability from a full joint distribution?
+Q056,Analyze,"Why does a naive Bayes model make the calculation easier, and what assumption is behind it?"
+Q058,Evaluate,"Is the naive Bayes assumption realistic for text classification, and does it still work well?"
+Q060,Create,How could I build a naive Bayes spam filter for my e-mail?
+Q062,Remember,What is a conditional probability table?
+Q064,Understand,What does the Markov blanket of a node mean?
+Q066,Apply,How do I use rejection sampling to estimate a probability in a Bayesian network?
+Q068,Analyze,How do likelihood weighting and Gibbs sampling differ?
+Q070,Evaluate,Why is a causal network more useful than an ordinary Bayesian network for predicting the effect of an action?
+Q072,Create,How would I build a Bayesian network to diagnose why my car does not start?
+Q074,Remember,What is a discount factor?
+Q076,Understand,What is a policy in a Markov decision process?
+Q078,Apply,How do I compute the utility of a sequence of rewards when future rewards are discounted?
+Q080,Analyze,How is value iteration different from policy iteration?
+Q082,Evaluate,"Is the Gittins index a good way to solve bandit problems, and what are its limits?"
+Q084,Create,How would I design a strategy for choosing between several slot machines to win the most money?
+Q086,Remember,What is reinforcement learning?
+Q088,Understand,What is the trade-off between exploration and exploitation?
+Q090,Apply,How do I update a Q-value after one observed transition with the TD Q-learning rule?
+Q092,Analyze,What is the difference between passive and active reinforcement learning?
+Q094,Evaluate,"Is reward shaping a safe idea, or can it push the agent into the wrong behaviour?"
+Q096,Create,How would I design a reinforcement learning agent that learns to play a simple video game?
