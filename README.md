@@ -113,8 +113,8 @@ and put it in `models/bloom_bert_study2/`.
 | `results/` | result tables |
 | `app/`, `notebooks/` | rewriting demo, the combined app (rewriting demo + tutor) and demo notebook |
 | `paper/` | small scripts that made tables for the paper |
-| `simple_text_substitution/` | Section 3.3: can simple word substitutions explain the rewriting gain? |
-| `two_human_judgements/` | Section 3.4: two tutor questions judged by both annotators |
+| `simple_text_substitution/` | Can simple word substitutions explain the rewriting gain? |
+| `two_human_judgements/` | Two tutor questions judged by both annotators |
 | `tutor_conversation_Q044_no_book/` | conversations that start with question Q044; tutor without the textbook (used in the paper) |
 
 The folders `simple_text_substitution/`, `two_human_judgements/` and `tutor_conversation_Q044_no_book/` hold
