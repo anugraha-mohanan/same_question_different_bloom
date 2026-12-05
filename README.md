@@ -186,15 +186,3 @@ The folders `simple_text_substitution/`, `two_human_judgements/` and `tutor_conv
 additional analyses. They use the shared `src/`, `models/` and `data/` of this repository; their own results are in
 their `results/` folders. Each has its own README.
 
-## Citation
-
-The paper is under review. If you use this code or data, please cite:
-
-```bibtex
-@inproceedings{mohanan2027samequestion,
-  title     = {Same Question, Different Bloom Level? Rewriting Informal Questions for a Socratic Tutor},
-  author    = {Kannoth Mohanan, Anugraha and Paramel Pattathil, Reshma and Esteban Toscano, Aurora and Nowaczyk, S{\l}awomir},
-  booktitle = {Advances in Intelligent Data Analysis XXV (IDA 2027)},
-  year      = {2027}
-}
-```
