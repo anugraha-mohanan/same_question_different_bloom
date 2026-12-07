@@ -1,7 +1,7 @@
-"""TODO 2: agreement with the textbook label, split by whether the rewrite kept the meaning.
+"""Textbook agreement by meaning: agreement with the textbook label, split by whether the rewrite kept the meaning.
 
 Uses the saved predictions (results/level_table_official.csv) and the agreed meaning labels.
-    python paper/todo2_meaning_table.py
+    python paper/textbook_agreement_by_meaning.py
 """
 import os
 import sys

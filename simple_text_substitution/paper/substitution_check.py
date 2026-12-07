@@ -49,7 +49,7 @@ def substitute(text):
 # 2. the 48 held-out informal questions and the saved labels
 questions = pd.read_csv(rb.QUESTIONS, encoding="utf-8-sig")
 test = questions[questions["split"] == "test"].set_index("id")
-saved = pd.read_csv(os.path.join(ROOT, "results", "level_table_official.csv"))
+saved = pd.read_csv(os.path.join(PAPER, "results", "level_table_official.csv"))
 saved = saved[saved["split"] == "test"].pivot(index="id", columns="version", values="bert_level")
 assert len(test) == 48 and set(test.index) == set(saved.index)
 

@@ -5,7 +5,7 @@ Inputs (read only):
   data/questions/evaluation_questions(second_labeller).csv               filled sheet (Item 1-48, no ids)
   data/questions/evaluation_questions(before_sending_to_second_labeller).csv   key: same rows in the same order, with ids
   data/questions/target_levels_provenance/step5_questions_DRAFT_with_drafted_levels_backup.csv   targets + textbook labels
-Output: results/todo3_second_author.csv
+Output: results/second_author_labels.csv
     python paper/second_author_check.py
 """
 import os
@@ -68,4 +68,4 @@ print(df[df["same_task"] != "Yes"][["Item", "id", "same_task"]].to_string(index=
 
 out = df[["Item", "id", "textbook_question", "informal_question", "target", "textbook_label", "second_author",
           "same_task", "note"]]
-out.to_csv(os.path.join(ROOT, "results", "todo3_second_author.csv"), index=False, encoding="utf-8")
+out.to_csv(os.path.join(ROOT, "results", "second_author_labels.csv"), index=False, encoding="utf-8")

@@ -53,7 +53,7 @@ df["first_note"] = first["human_note"].values
 df["second_note"] = second["your_note"].values
 df["agreed_note"] = cons["human_note"].values
 
-saved = pd.read_csv(os.path.join(ROOT, "results", "tutor_levels_official.csv"), dtype=str).fillna("")
+saved = pd.read_csv(os.path.join(PAPER, "results", "tutor_levels_official.csv"), dtype=str).fillna("")
 saved = saved[saved["kind"] == "course"][["id", "wording", "version", "tutor_reply", "tutor_level", "tutor_conf",
                                           "target_level", "pages"]]
 df = df.merge(saved, on=["id", "wording", "version"], how="left", validate="one_to_one")

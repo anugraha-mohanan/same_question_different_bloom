@@ -9,8 +9,8 @@ gains, losses, and the paired difference with a 95 % bootstrap CI (10,000 resamp
 reproduce.py). Done for all 48 test questions and for the 43 rewrites that kept the meaning.
 
 Inputs (saved labels only, no model is run):
-  results/todo3_joined.csv           classifier labels (formal, informal, rewritten), target level, meaning label
-  results/todo3_second_author.csv    second annotator's label of each formal question
+  results/planned_bloom_level_agreement.csv   classifier labels (formal, informal, rewritten), target level, meaning label
+  results/second_author_labels.csv            second annotator's label of each formal question
 Outputs:
   results/second_reader_table.csv, results/second_reader_table_output.txt
 
@@ -35,8 +35,8 @@ def level(text):
     return str(text).strip().capitalize().replace("Analyze", "Analyse")
 
 
-joined = pd.read_csv(os.path.join(RESULTS, "todo3_joined.csv"))
-second = pd.read_csv(os.path.join(RESULTS, "todo3_second_author.csv"))[["id", "second_author", "target"]]
+joined = pd.read_csv(os.path.join(RESULTS, "planned_bloom_level_agreement.csv"))
+second = pd.read_csv(os.path.join(RESULTS, "second_author_labels.csv"))[["id", "second_author", "target"]]
 d = joined.merge(second, on="id", how="inner", validate="1:1")
 assert len(d) == 48
 for col in ["label_textbook", "label_informal", "label_rewritten", "planned_level", "second_author", "target"]:

@@ -186,3 +186,15 @@ The folders `simple_text_substitution/`, `two_human_judgements/` and `tutor_conv
 additional analyses. They use the shared `src/`, `models/` and `data/` of this repository; their own results are in
 their `results/` folders. Each has its own README.
 
+### Scripts in `paper/`
+
+They read saved labels only; no model is run. Run each from the repository folder, e.g.
+`.venv\Scripts\python.exe paper/second_reader_table.py`.
+
+| Script | What it does | Output |
+|---|---|---|
+| `textbook_agreement_by_meaning.py` | agreement with the formal wording's level before and after rewriting, split by whether the rewrite kept the meaning | printed table |
+| `second_author_check.py` | compares the second author's Bloom labels of the 48 test questions with the planned levels and the classifier's labels | `results/second_author_labels.csv` |
+| `second_reader_table.py` | repeats the rewriting result with three references: planned level, second author's label, classifier's label | `results/second_reader_table.csv`, `results/second_reader_table_output.txt` |
+| `raw_classifications_table.py` | the raw classifier labels per test question (formal, informal, substituted, rewritten) | `results/raw_classifications_test.csv` |
+
